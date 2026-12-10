@@ -1,0 +1,32 @@
+import pandas as pd
+
+# Läs rådata från Bronze
+df = pd.read_json("data/bronze/raw_job_ads.json")
+
+# Välj viktiga kolumner
+columns_to_keep = [
+    "id",
+    "headline",
+    "employer",
+    "description",
+    "occupation",
+    "occupation_group",
+    "occupation_field",
+    "must_have",
+    "nice_to_have",
+    "publication_date",
+    "application_deadline",
+    "employment_type",
+    "working_hours_type"
+]
+
+# Skapa en rensad DataFrame
+df_clean = df[columns_to_keep].copy()
+
+# Kontrollera resultatet
+print("Number of job ads:", len(df_clean))
+print("Number of columns:", len(df_clean.columns))
+print(df_clean.columns.tolist())
+
+# Spara den rensade datan i Silver
+df_clean.to_csv("data/silver/clean_job_ads.csv", index=False)

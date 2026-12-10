@@ -34,7 +34,7 @@ while True:
 
     offset += limit
 
-with open("data/raw_job_ads.json", "w", encoding="utf-8") as file:
+with open("data/bronze/raw_job_ads.json", "w", encoding="utf-8") as file:
     json.dump(all_ads, file, ensure_ascii=False, indent=4)
 
 print("Total ads:", data["total"]["value"])
