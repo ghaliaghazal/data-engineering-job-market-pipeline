@@ -30,3 +30,11 @@ print(df_clean.columns.tolist())
 
 # Spara den rensade datan i Silver
 df_clean.to_csv("data/silver/clean_job_ads.csv", index=False)
+
+print("Silver data saved successfully!")
+
+# Läs den sparade Silver-filen
+df_silver = pd.read_csv("data/silver/clean_job_ads.csv")
+
+# Kontrollera saknade värden
+print(df_silver.isnull().sum().sort_values(ascending=False))
