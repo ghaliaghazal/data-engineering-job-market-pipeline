@@ -52,3 +52,9 @@ print("Number of duplicate IDs:", df_silver["id"].duplicated().sum())
 
 # Kontrollera datatyper
 print(df_silver.dtypes)
+
+# Undersök efterfrågade kompetenser
+print(df_silver["must_have"].head(5))
+print(df_silver["nice_to_have"].head(5))
+
+print(df_silver["must_have"].iloc[2])
