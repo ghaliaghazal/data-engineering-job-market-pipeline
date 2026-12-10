@@ -38,3 +38,6 @@ df_silver = pd.read_csv("data/silver/clean_job_ads.csv")
 
 # Kontrollera saknade värden
 print(df_silver.isnull().sum().sort_values(ascending=False))
+
+# Kontrollera dubbletter baserat på jobbannonsens ID
+print("Number of duplicate IDs:", df_silver["id"].duplicated().sum())
