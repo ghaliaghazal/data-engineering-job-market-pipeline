@@ -20,7 +20,7 @@ response = requests.get(
 print(response.status_code)
 
 data = response.json()
-with open("backend/data/raw_job_ads.json", "w", encoding="utf-8") as file:
+with open("data/raw_job_ads.json", "w", encoding="utf-8") as file:
     json.dump(data["hits"], file, ensure_ascii=False, indent=4)
 
 print("Total ads:", data["total"]["value"])

@@ -1,5 +1,7 @@
-import pandas as pd
+import json
 
-df = pd.read_csv("backend/data/DataEngineer.csv")
+with open("data/raw_job_ads.json", "r", encoding="utf-8") as file:
+    data = json.load(file)
 
-print(df.head())
+print("Number of job ads:", len(data))
+print(data[0]["headline"])
