@@ -23,6 +23,11 @@ columns_to_keep = [
 # Skapa en rensad DataFrame
 df_clean = df[columns_to_keep].copy()
 
+# Konvertera datumkolumner till datetime
+df_clean["publication_date"] = pd.to_datetime(df_clean["publication_date"])
+df_clean["application_deadline"] = pd.to_datetime(df_clean["application_deadline"])
+
+
 # Kontrollera resultatet
 print("Number of job ads:", len(df_clean))
 print("Number of columns:", len(df_clean.columns))
@@ -34,10 +39,16 @@ df_clean.to_csv("data/silver/clean_job_ads.csv", index=False)
 print("Silver data saved successfully!")
 
 # Läs den sparade Silver-filen
-df_silver = pd.read_csv("data/silver/clean_job_ads.csv")
+df_silver = pd.read_csv(
+    "data/silver/clean_job_ads.csv",
+    parse_dates=["publication_date", "application_deadline"]
+)
 
 # Kontrollera saknade värden
 print(df_silver.isnull().sum().sort_values(ascending=False))
 
 # Kontrollera dubbletter baserat på jobbannonsens ID
 print("Number of duplicate IDs:", df_silver["id"].duplicated().sum())
+
+# Kontrollera datatyper
+print(df_silver.dtypes)
