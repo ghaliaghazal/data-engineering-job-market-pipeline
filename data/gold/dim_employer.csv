@@ -1,639 +1,454 @@
 employer_id,employer
-1,"{'phone_number': None, 'email': None, 'url': 'ASearch.se', 'organization_number': '5590195680', 'name': 'A-Search AB', 'workplace': 'A-Search AB'}"
-2,"{'phone_number': None, 'email': None, 'url': 'coody.com', 'organization_number': '5593549313', 'name': 'Coody AB', 'workplace': ""Coody's kontor""}"
-3,"{'phone_number': None, 'email': None, 'url': 'deerdata.se', 'organization_number': '5594423559', 'name': 'Deer Data AB', 'workplace': 'Deer Data AB'}"
-4,"{'phone_number': None, 'email': None, 'url': 'eissrekrytering.se', 'organization_number': '5591373484', 'name': 'EISS Rekrytering & Search AB', 'workplace': 'EISS Recruitment'}"
-5,"{'phone_number': None, 'email': None, 'url': 'hivestreaming.com', 'organization_number': '5566485396', 'name': 'Hive Streaming AB', 'workplace': 'Hive Streaming AB'}"
-6,"{'phone_number': None, 'email': None, 'url': 'http://celsusengineering.se', 'organization_number': '5592802234', 'name': 'Celsus Engineering AB', 'workplace': 'Celsus Engineering AB'}"
-7,"{'phone_number': None, 'email': None, 'url': 'http://cilbuper.se', 'organization_number': '5590501804', 'name': 'cilbuper IT AB', 'workplace': 'cilbuper IT AB'}"
-8,"{'phone_number': None, 'email': None, 'url': 'http://doktor.se', 'organization_number': '5590580089', 'name': 'Doktorse Nordic AB', 'workplace': 'Doktor.se'}"
-9,"{'phone_number': None, 'email': None, 'url': 'http://explipro.com', 'organization_number': '5568739337', 'name': 'Explipro Group AB', 'workplace': 'Explipro'}"
-10,"{'phone_number': None, 'email': None, 'url': 'http://kraftsam.se', 'organization_number': '5590649207', 'name': 'Kraftsam Rekrytering & Bemanning AB', 'workplace': 'Kraftsam Rekrytering & Bemanning AB'}"
-11,"{'phone_number': None, 'email': None, 'url': 'http://nxtinterim.se/', 'organization_number': '5592063852', 'name': 'NXT Interim Malmö AB', 'workplace': 'NXT Interim Malmö AB'}"
-12,"{'phone_number': None, 'email': None, 'url': 'http://nxtinterim.se/', 'organization_number': '5592774078', 'name': 'NXT Interim Stockholm AB', 'workplace': 'NXT Interim Stockholm AB'}"
-13,"{'phone_number': None, 'email': None, 'url': 'http://parksandresorts.com/', 'organization_number': '5566962493', 'name': 'Parks & Resorts Scandinavia AB', 'workplace': 'Parks and Resorts'}"
-14,"{'phone_number': None, 'email': None, 'url': 'http://polisen.se', 'organization_number': '2021000076', 'name': 'Polismyndigheten', 'workplace': 'Polismyndigheten'}"
-15,"{'phone_number': None, 'email': None, 'url': 'http://redeploy.com', 'organization_number': '5590055280', 'name': 'Redeploy AB', 'workplace': 'Redeploy AB'}"
-16,"{'phone_number': None, 'email': None, 'url': 'http://stenaline.se', 'organization_number': '5562317825', 'name': 'Stena Line Scandinavia AB', 'workplace': 'Stena Line'}"
-17,"{'phone_number': None, 'email': None, 'url': 'http://www.Centio.se', 'organization_number': '5591532907', 'name': 'Centio Consulting Group AB', 'workplace': 'Centio'}"
-18,"{'phone_number': None, 'email': None, 'url': 'http://www.academicwork.se', 'organization_number': '5565595450', 'name': 'Academic Work Sweden AB', 'workplace': 'Academic Work'}"
-19,"{'phone_number': None, 'email': None, 'url': 'http://www.adecco.se/', 'organization_number': '5564472677', 'name': 'Adecco Sweden AB', 'workplace': 'Adecco Sweden AB'}"
-20,"{'phone_number': None, 'email': None, 'url': 'http://www.ahlsell.se/', 'organization_number': '5560129206', 'name': 'Ahlsell Sverige AB', 'workplace': 'Ahlsell Sverige AB'}"
-21,"{'phone_number': None, 'email': None, 'url': 'http://www.comparico.se/jobba-hos-oss', 'organization_number': '5568512312', 'name': 'Comparico AB', 'workplace': 'Remote'}"
-22,"{'phone_number': None, 'email': None, 'url': 'http://www.datamaticstechnologies.com', 'organization_number': '5591980767', 'name': 'Think. Done. AB', 'workplace': 'Think Done AB'}"
-23,"{'phone_number': None, 'email': None, 'url': 'http://www.ecareer.se', 'organization_number': '5591629901', 'name': 'Ecareer AB', 'workplace': 'ecareer'}"
-24,"{'phone_number': None, 'email': None, 'url': 'http://www.eon.com', 'organization_number': '5560068420', 'name': 'E.On Sverige AB', 'workplace': 'E.ON Energiinfrastruktur AB'}"
-25,"{'phone_number': None, 'email': None, 'url': 'http://www.exempel.com', 'organization_number': '5595218818', 'name': 'Zetterholm & Partners AB', 'workplace': 'Zetterholm & Partners AB '}"
-26,"{'phone_number': None, 'email': None, 'url': 'http://www.fi.se/', 'organization_number': '2021004235', 'name': 'Finansinspektionen', 'workplace': 'Finansinspektionen'}"
-27,"{'phone_number': None, 'email': None, 'url': 'http://www.forsakringskassan.se/omfk/jobba_hos_oss', 'organization_number': '2021005521', 'name': 'Försäkringskassan', 'workplace': 'Försäkringskassan'}"
-28,"{'phone_number': None, 'email': None, 'url': 'http://www.fra.se', 'organization_number': '2021000365', 'name': 'Försvarets Radioanstalt', 'workplace': 'FRA'}"
-29,"{'phone_number': None, 'email': None, 'url': 'http://www.hedinit.com', 'organization_number': '5569544017', 'name': 'Hedin IT AB', 'workplace': 'Hedin IT'}"
-30,"{'phone_number': None, 'email': None, 'url': 'http://www.ikea.com', 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA Marketing & Communication AB'}"
-31,"{'phone_number': None, 'email': None, 'url': 'http://www.innovativeheads.com', 'organization_number': '5592816952', 'name': 'Innovative Heads AB', 'workplace': 'Innovative Heads AB'}"
-32,"{'phone_number': None, 'email': None, 'url': 'http://www.itm8.se/', 'organization_number': '5569908485', 'name': 'itm8 Sverige AB', 'workplace': 'itm8 Sweden'}"
-33,"{'phone_number': None, 'email': None, 'url': 'http://www.jobs.ikea.com', 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA of Sweden AB'}"
-34,"{'phone_number': None, 'email': None, 'url': 'http://www.kivra.se', 'organization_number': '5568402266', 'name': 'Kivra AB', 'workplace': 'Kivra AB'}"
-35,"{'phone_number': None, 'email': None, 'url': 'http://www.norrkoping.se', 'organization_number': '2120000456', 'name': 'Norrköpings kommun', 'workplace': 'Norrköpings kommun'}"
-36,"{'phone_number': None, 'email': None, 'url': 'http://www.perido.se', 'organization_number': '5566396387', 'name': 'Perido AB', 'workplace': 'Perido AB'}"
-37,"{'phone_number': None, 'email': None, 'url': 'http://www.phantoms.se', 'organization_number': '5592835150', 'name': 'Phantoms Tech AB', 'workplace': 'Phantoms'}"
-38,"{'phone_number': None, 'email': None, 'url': 'http://www.progalaxy.se', 'organization_number': '5593660524', 'name': 'Professional Galaxy AB', 'workplace': 'Professional Galaxy AB'}"
-39,"{'phone_number': None, 'email': None, 'url': 'http://www.quinyx.com', 'organization_number': '5567044580', 'name': 'Quinyx AB', 'workplace': 'Quinyx'}"
-40,"{'phone_number': None, 'email': None, 'url': 'http://www.riksbank.se/', 'organization_number': '2021002684', 'name': 'Sveriges Riksbank', 'workplace': 'Riksbanken'}"
-41,"{'phone_number': None, 'email': None, 'url': 'http://www.schibsted.com/', 'organization_number': '5566103429', 'name': 'Blocket AB', 'workplace': 'Schibsted Marketplaces'}"
-42,"{'phone_number': None, 'email': None, 'url': 'http://www.schibsted.com/', 'organization_number': '5566103429', 'name': 'Blocket AB', 'workplace': 'Schibsted'}"
-43,"{'phone_number': None, 'email': None, 'url': 'http://www.schibstedmedia.com/', 'organization_number': '5594635061', 'name': 'Schibsted Media Products & Technology AB', 'workplace': 'Schibsted'}"
-44,"{'phone_number': None, 'email': None, 'url': 'http://www.sinch.com', 'organization_number': '5567475495', 'name': 'Sinch Sweden AB', 'workplace': 'Sinch Sweden AB'}"
-45,"{'phone_number': None, 'email': None, 'url': 'http://www.sjr.se/', 'organization_number': '5566523980', 'name': 'SJR in Sweden AB', 'workplace': 'SJR in Sweden AB'}"
-46,"{'phone_number': None, 'email': None, 'url': 'http://www.skillhuset.se', 'organization_number': '5594627696', 'name': 'SkillHuset Sweden AB', 'workplace': 'SkillHuset Sweden AB'}"
-47,"{'phone_number': None, 'email': None, 'url': 'http://www.skolverket.se/lediga-jobb', 'organization_number': '2021004185', 'name': 'Statens Skolverk', 'workplace': 'It-avdelningen, Enheten för förvaltning och systemutveckling 1'}"
-48,"{'phone_number': None, 'email': None, 'url': 'http://www.socialstyrelsen.se', 'organization_number': '2021000555', 'name': 'Socialstyrelsen', 'workplace': 'Socialstyrelsen'}"
-49,"{'phone_number': None, 'email': None, 'url': 'http://www.softhouse.se', 'organization_number': '5565355681', 'name': 'Softhouse Nordic AB', 'workplace': 'Softhouse '}"
-50,"{'phone_number': None, 'email': None, 'url': 'http://www.sogeti.se/', 'organization_number': '5566314687', 'name': 'Sogeti Sverige AB', 'workplace': 'Sogeti'}"
-51,"{'phone_number': None, 'email': None, 'url': 'http://www.stockholm.se/Arbete/Lediga-jobb-och-praktik/', 'organization_number': '2120000142', 'name': 'Stockholms kommun', 'workplace': 'Stockholms stad, Trafikkontoret, Stadsmiljö, Analys och stöd'}"
-52,"{'phone_number': None, 'email': None, 'url': 'http://www.svk.se', 'organization_number': '2021004284', 'name': 'Svenska Kraftnät', 'workplace': 'Svenska Kraftnät'}"
-53,"{'phone_number': None, 'email': None, 'url': 'http://www.swedq.se', 'organization_number': '5590221916', 'name': 'SwedQ AB', 'workplace': 'SwedQ'}"
-54,"{'phone_number': None, 'email': None, 'url': 'http://www.techseed.se', 'organization_number': '5593723488', 'name': 'TechSeed AB', 'workplace': 'TechSeed'}"
-55,"{'phone_number': None, 'email': None, 'url': 'http://www.tekkli.com', 'organization_number': '5593814881', 'name': 'Tekkli AB', 'workplace': 'Tekkli AB'}"
-56,"{'phone_number': None, 'email': None, 'url': 'http://www.vend.com/', 'organization_number': '5566103429', 'name': 'Vend Marketplaces AB', 'workplace': 'Vend'}"
-57,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': ' Stockholm'}"
-58,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Finspång'}"
-59,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Gothenburg'}"
-60,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Lund'}"
-61,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Malmo'}"
-62,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Malmo/Lund'}"
-63,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Malmö'}"
-64,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Remote within Sweden'}"
-65,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Skåne län'}"
-66,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Solna'}"
-67,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Stockholm'}"
-68,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Södertälje'}"
-69,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Trollhättan'}"
-70,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Örebro'}"
-71,"{'phone_number': None, 'email': None, 'url': 'http://www.veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Örebro/Stockholm'}"
-72,"{'phone_number': None, 'email': None, 'url': 'http://www.weqube.se', 'organization_number': '5592704554', 'name': 'WeQube AB', 'workplace': 'WeQube Göteborg'}"
-73,"{'phone_number': None, 'email': None, 'url': 'http://www.wiseit.se', 'organization_number': '5569195356', 'name': 'Wise IT AB', 'workplace': 'Wise'}"
-74,"{'phone_number': None, 'email': None, 'url': 'http://www.wolt.com', 'organization_number': '5593892309', 'name': 'Wolt Development Sverige AB', 'workplace': 'Wolt Development Sverige AB'}"
-75,"{'phone_number': None, 'email': None, 'url': 'http://www.wsp.com', 'organization_number': '5560574880', 'name': 'Wsp Sverige AB', 'workplace': 'WSP Sverige'}"
-76,"{'phone_number': None, 'email': None, 'url': 'https://a-hub.se', 'organization_number': '5591779656', 'name': 'A Hub AB', 'workplace': 'A-hub'}"
-77,"{'phone_number': None, 'email': None, 'url': 'https://accigo.se', 'organization_number': '5566541602', 'name': 'ACCIGO AKTIEBOLAG', 'workplace': 'Accigo'}"
-78,"{'phone_number': None, 'email': None, 'url': 'https://active-search.se/', 'organization_number': '5566631254', 'name': 'Active Search & Hr Consulting In Europé AB', 'workplace': 'Active Search & Hr Consulting In Europé AB'}"
-79,"{'phone_number': None, 'email': None, 'url': 'https://adage.se', 'organization_number': '5591521660', 'name': 'Adage AB', 'workplace': 'Adage AB'}"
-80,"{'phone_number': None, 'email': None, 'url': 'https://aliby.se/rekrytering/rekrytering-search-headhunting/', 'organization_number': '5590741145', 'name': 'Aliby Consulting AB', 'workplace': 'Aliby-Headhunting and Talent Advisory'}"
-81,"{'phone_number': None, 'email': None, 'url': 'https://amazon.jobs/en/jobs/3155185/data-center-engineer-data-center-operations-engineering', 'organization_number': '5568333503', 'name': 'Amazon Data Services Sweden AB', 'workplace': 'Amazon'}"
-82,"{'phone_number': None, 'email': None, 'url': 'https://amazon.jobs/en/jobs/3179828/customer-success-engineer-data-center-learning', 'organization_number': '5568333503', 'name': 'Amazon Data Services Sweden AB', 'workplace': 'Amazon'}"
-83,"{'phone_number': None, 'email': None, 'url': 'https://ants.se/', 'organization_number': '5566536230', 'name': 'Ants Akademiskt Nätverk av Tekniska Studenter AB', 'workplace': 'Ants'}"
-84,"{'phone_number': None, 'email': None, 'url': 'https://astek-se.net', 'organization_number': '5562274000', 'name': 'ASTEK SWEDEN AB', 'workplace': 'Astek Sweden AB'}"
-85,"{'phone_number': None, 'email': None, 'url': 'https://bambuser.com', 'organization_number': '5567313126', 'name': 'Bambuser AB', 'workplace': 'Bambuser'}"
-86,"{'phone_number': None, 'email': None, 'url': 'https://bim.com', 'organization_number': '5568567696', 'name': 'Bimobject AB', 'workplace': 'Bim.com'}"
-87,"{'phone_number': None, 'email': None, 'url': 'https://britepayments.com/', 'organization_number': '5591161632', 'name': 'Brite AB', 'workplace': 'Brite'}"
-88,"{'phone_number': None, 'email': None, 'url': 'https://career.airahome.com', 'organization_number': '5593523649', 'name': 'Aira Group AB', 'workplace': 'Aira'}"
-89,"{'phone_number': None, 'email': None, 'url': 'https://career.bannerflow.com', 'organization_number': '5568171242', 'name': 'Bannerflow AB', 'workplace': 'Bannerflow'}"
-90,"{'phone_number': None, 'email': None, 'url': 'https://career.cabeza.se', 'organization_number': '5569814816', 'name': 'Cabeza Rekrytering och Konsulting AB', 'workplace': 'Cabeza'}"
-91,"{'phone_number': None, 'email': None, 'url': 'https://career.columbusglobal.com', 'organization_number': '5568177124', 'name': 'Columbus Sweden AB', 'workplace': 'Columbus Sweden, Poland, Germany & Czech Republic'}"
-92,"{'phone_number': None, 'email': None, 'url': 'https://career.corechange.se', 'organization_number': '5594188095', 'name': 'CoreChange Tech AB', 'workplace': 'CoreChange '}"
-93,"{'phone_number': None, 'email': None, 'url': 'https://career.deploja.se', 'organization_number': '5569328155', 'name': 'Deploja AB', 'workplace': 'Deploja AB'}"
-94,"{'phone_number': None, 'email': None, 'url': 'https://career.forefrontamplify.se', 'organization_number': '5594179391', 'name': 'Forefront Amplify AB', 'workplace': 'Forefront Amplify'}"
-95,"{'phone_number': None, 'email': None, 'url': 'https://career.knightecgroup.com', 'organization_number': '5564030996', 'name': 'Knightec Group Software and Cloud AB', 'workplace': 'Knightec Group Sweden'}"
-96,"{'phone_number': None, 'email': None, 'url': 'https://career.nextory.com', 'organization_number': '5567084149', 'name': 'Nextory AB', 'workplace': 'Nextory'}"
-97,"{'phone_number': None, 'email': None, 'url': 'https://career.nordnetab.com', 'organization_number': '5164060021', 'name': 'Nordnet Bank AB', 'workplace': 'Nordnet'}"
-98,"{'phone_number': None, 'email': None, 'url': 'https://career.qliro.com', 'organization_number': '5569622441', 'name': 'Qliro AB', 'workplace': 'Qliro'}"
-99,"{'phone_number': None, 'email': None, 'url': 'https://career.swedq.se', 'organization_number': '5590221916', 'name': 'SwedQ AB', 'workplace': 'SwedQ'}"
-100,"{'phone_number': None, 'email': None, 'url': 'https://career.telavox.com', 'organization_number': '5566007786', 'name': 'Telavox AB', 'workplace': 'Telavox'}"
-101,"{'phone_number': None, 'email': None, 'url': 'https://career.vitrolifegroup.com', 'organization_number': '5565466298', 'name': 'VITROLIFE SWEDEN AKTIEBOLAG', 'workplace': 'Vitrolife Group'}"
-102,"{'phone_number': None, 'email': None, 'url': 'https://careers.cdon.com', 'organization_number': '5564061702', 'name': 'CDON AB', 'workplace': 'CDON Group'}"
-103,"{'phone_number': None, 'email': None, 'url': 'https://careers.cyberinstincts.com', 'organization_number': '5591548135', 'name': 'Cyber Instincts AB', 'workplace': 'Cyber Instincts AB'}"
-104,"{'phone_number': None, 'email': None, 'url': 'https://careers.embark-studios.com', 'organization_number': '5591723019', 'name': 'Embark Studios AB', 'workplace': 'Embark Studios'}"
-105,"{'phone_number': None, 'email': None, 'url': 'https://careers.envoketalent.com', 'organization_number': '5591674436', 'name': 'Envoke Talent AB', 'workplace': 'Envoke Talent AB'}"
-106,"{'phone_number': None, 'email': None, 'url': 'https://careers.hivestreaming.com', 'organization_number': '5566485396', 'name': 'Hive Streaming AB', 'workplace': 'Hive Streaming'}"
-107,"{'phone_number': None, 'email': None, 'url': 'https://careers.kaisa.io', 'organization_number': '5567510689', 'name': 'Kaisa Technologies AB', 'workplace': 'Kaisa'}"
-108,"{'phone_number': None, 'email': None, 'url': 'https://careers.noba.bank', 'organization_number': '5566477286', 'name': 'NOBA Bank Group AB (publ)', 'workplace': 'NOBA BANK GROUP'}"
-109,"{'phone_number': None, 'email': None, 'url': 'https://careers.nordea.com/job-invite/1951/', 'organization_number': '5164111683', 'name': 'Nordea Bank Abp, Filial i Sverige', 'workplace': 'Nordea Bank Abp Filial i Sverige'}"
-110,"{'phone_number': None, 'email': None, 'url': 'https://careers.nordea.com/job-invite/3147/', 'organization_number': '5164111683', 'name': 'Nordea Bank Abp, Filial i Sverige', 'workplace': 'Nordea Bank Abp Filial i Sverige'}"
-111,"{'phone_number': None, 'email': None, 'url': 'https://careers.northmill.com', 'organization_number': '5567094866', 'name': 'Northmill Bank AB', 'workplace': 'Northmill Bank'}"
-112,"{'phone_number': None, 'email': None, 'url': 'https://careers.oatly.com', 'organization_number': '5564461043', 'name': 'Oatly AB', 'workplace': 'Oatly AB'}"
-113,"{'phone_number': None, 'email': None, 'url': 'https://careers.progalaxy.se', 'organization_number': '5593660524', 'name': 'Professional Galaxy AB', 'workplace': 'Professional Galaxy AB'}"
-114,"{'phone_number': None, 'email': None, 'url': 'https://careers.qbemanning.se', 'organization_number': '5567199962', 'name': 'Quattro Bemanning & Rekrytering AB', 'workplace': 'Q Sverige '}"
-115,"{'phone_number': None, 'email': None, 'url': 'https://careers.resurs.com', 'organization_number': '5164010208', 'name': 'Resurs Bank Aktiebolag', 'workplace': 'Resurs Bank'}"
-116,"{'phone_number': None, 'email': None, 'url': 'https://careers.telenor.se', 'organization_number': '5564210309', 'name': 'Telenor Sverige AB', 'workplace': 'Telenor Sweden'}"
-117,"{'phone_number': None, 'email': None, 'url': 'https://careers.tendium.com', 'organization_number': '5591696843', 'name': 'Tendium AB', 'workplace': 'Tendium'}"
-118,"{'phone_number': None, 'email': None, 'url': 'https://careers.viaplaygroup.com', 'organization_number': '5563047041', 'name': 'Viaplay Group Sweden AB', 'workplace': 'Viaplay Group'}"
-119,"{'phone_number': None, 'email': None, 'url': 'https://careers.voi.com', 'organization_number': '5591602999', 'name': 'Voi Technology AB', 'workplace': 'Voi Technology'}"
-120,"{'phone_number': None, 'email': None, 'url': 'https://careers.wrknest.se', 'organization_number': '5592932213', 'name': 'Wrknest AB', 'workplace': 'Wrknest'}"
-121,"{'phone_number': None, 'email': None, 'url': 'https://careersweden.knowit.se', 'organization_number': '5563910354', 'name': 'Knowit AB (Publ)', 'workplace': 'Knowit Sweden'}"
-122,"{'phone_number': None, 'email': None, 'url': 'https://careersweden.knowit.se', 'organization_number': '5563910354', 'name': 'Knowit Aktiebolag (publ)', 'workplace': 'Knowit Sweden'}"
-123,"{'phone_number': None, 'email': None, 'url': 'https://cleverex.se/', 'organization_number': '5590820287', 'name': 'Cleverex Bemanning AB', 'workplace': 'Cleverex Bemanning AB'}"
-124,"{'phone_number': None, 'email': None, 'url': 'https://codento.com/', 'organization_number': '5595115865', 'name': 'Codento AB', 'workplace': 'Codento'}"
-125,"{'phone_number': None, 'email': None, 'url': 'https://combine.se/', 'organization_number': '5566745484', 'name': 'Combine Control Systems AB', 'workplace': 'Combine'}"
-126,"{'phone_number': None, 'email': None, 'url': 'https://consultancy.eccoci.se/', 'organization_number': '5569481350', 'name': 'Eccoci AB', 'workplace': 'Eccoci'}"
-127,"{'phone_number': None, 'email': None, 'url': 'https://cv.21activa.se/cv_21activa/iframe.jsp?', 'organization_number': '5593138133', 'name': '21Activa Bemanning & Rekrytering AB', 'workplace': '21Activa Bemanning & Rekrytering AB'}"
-128,"{'phone_number': None, 'email': None, 'url': 'https://deploja.se/', 'organization_number': '5569328155', 'name': 'Deploja AB', 'workplace': 'Deploja AB'}"
-129,"{'phone_number': None, 'email': None, 'url': 'https://earlybird.se', 'organization_number': '5593542631', 'name': 'Early Bird AB', 'workplace': 'Early Bird'}"
-130,"{'phone_number': None, 'email': None, 'url': 'https://edgeoftalent.teamtailor.com', 'organization_number': '5569971871', 'name': 'Edge of Talent AB', 'workplace': 'Edge of Talent'}"
-131,"{'phone_number': None, 'email': None, 'url': 'https://edzagroup.se/', 'organization_number': '5593286411', 'name': 'EdZa AB', 'workplace': 'Ed:Za'}"
-132,"{'phone_number': None, 'email': None, 'url': 'https://edzagroup.teamtailor.com', 'organization_number': '5593286411', 'name': 'EdZa AB', 'workplace': 'Ed:Za'}"
-133,"{'phone_number': None, 'email': None, 'url': 'https://embeddedskills.se/jobbannons-iot-engineer-azure', 'organization_number': '5590168547', 'name': 'Embedded Skills United AB', 'workplace': 'Embedded Skills United AB'}"
-134,"{'phone_number': None, 'email': None, 'url': 'https://flower.teamtailor.com', 'organization_number': '5592575558', 'name': 'Flower Infrastructure Technologies AB', 'workplace': 'Flower'}"
-135,"{'phone_number': None, 'email': None, 'url': 'https://fortnoxab.teamtailor.com', 'organization_number': '5564696291', 'name': 'Fortnox AB', 'workplace': 'Fortnox AB'}"
-136,"{'phone_number': None, 'email': None, 'url': 'https://ictech.teamtailor.com', 'organization_number': '5568761521', 'name': 'Ictech Göteborg AB', 'workplace': 'Ictech'}"
-137,"{'phone_number': None, 'email': None, 'url': 'https://implema.se', 'organization_number': '5565506226', 'name': 'Implema AB', 'workplace': 'Implema AB'}"
-138,"{'phone_number': None, 'email': None, 'url': 'https://instabee.com', 'organization_number': '5593966236', 'name': 'Instabee Group AB', 'workplace': 'Instabee '}"
-139,"{'phone_number': None, 'email': None, 'url': 'https://jappa.jobs', 'organization_number': '5569868606', 'name': 'New Terms AB', 'workplace': 'Lorensberg, Göteborg'}"
-140,"{'phone_number': None, 'email': None, 'url': 'https://jobb.a-hub.se', 'organization_number': '5591779656', 'name': 'A Hub AB', 'workplace': 'A-hub'}"
-141,"{'phone_number': None, 'email': None, 'url': 'https://jobb.ants.se', 'organization_number': '5566536230', 'name': 'Ants Akademiskt Nätverk av Tekniska Studenter AB', 'workplace': 'Ants'}"
-142,"{'phone_number': None, 'email': None, 'url': 'https://jobb.itbemanning.se', 'organization_number': '5568406028', 'name': 'IT-bemanning Sverige AB', 'workplace': 'IT-bemanning AB'}"
-143,"{'phone_number': None, 'email': None, 'url': 'https://jobb.liminity.se', 'organization_number': '5590917851', 'name': 'Liminity AB', 'workplace': 'Liminity AB'}"
-144,"{'phone_number': None, 'email': None, 'url': 'https://jobb.miljonbemanning.se', 'organization_number': '5569599318', 'name': 'Miljonbemanning AB', 'workplace': 'Miljonbemanning'}"
-145,"{'phone_number': None, 'email': None, 'url': 'https://jobb.oddwork.se', 'organization_number': '5568479892', 'name': 'Oddwork Sweden AB', 'workplace': 'Oddwork'}"
-146,"{'phone_number': None, 'email': None, 'url': 'https://jobb.procruitment.se', 'organization_number': '5591727374', 'name': 'Procruitment AB', 'workplace': 'Procruitment '}"
-147,"{'phone_number': None, 'email': None, 'url': 'https://jobb.sj.se', 'organization_number': '5561961599', 'name': 'SJ AB', 'workplace': 'SJ AB'}"
-148,"{'phone_number': None, 'email': None, 'url': 'https://jobb.skill.se', 'organization_number': '5566858618', 'name': 'Skill Kompetenspartner AB', 'workplace': 'Skill Kompetenspartner AB'}"
-149,"{'phone_number': None, 'email': None, 'url': 'https://jobb.skill.se', 'organization_number': '5566858618', 'name': 'Skill Kompetenspartner AB', 'workplace': 'Skill Rekrytering & Bemanning AB'}"
-150,"{'phone_number': None, 'email': None, 'url': 'https://jobb.spiris.se', 'organization_number': '5562529155', 'name': 'Visma Spiris AB', 'workplace': 'Spiris'}"
-151,"{'phone_number': None, 'email': None, 'url': 'https://jobbify.se', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Hirelys kund'}"
-152,"{'phone_number': None, 'email': None, 'url': 'https://jobbify.se', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Jobylon'}"
-153,"{'phone_number': None, 'email': None, 'url': 'https://jobbify.se', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Justera Group'}"
-154,"{'phone_number': None, 'email': None, 'url': 'https://jobbify.se', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Scania Industrial Batteries'}"
-155,"{'phone_number': None, 'email': None, 'url': 'https://jobs.0to9.com', 'organization_number': '5569764110', 'name': '0to9 AB (publ)', 'workplace': '0TO9'}"
-156,"{'phone_number': None, 'email': None, 'url': 'https://jobs.arrowheadgamestudios.com', 'organization_number': '5567796544', 'name': 'Arrowhead Game Studios AB', 'workplace': 'Arrowhead Game Studios'}"
-157,"{'phone_number': None, 'email': None, 'url': 'https://jobs.astaagency.se', 'organization_number': '5594199704', 'name': 'Asta Agency AB', 'workplace': 'Asta Agency'}"
-158,"{'phone_number': None, 'email': None, 'url': 'https://jobs.avaron.se', 'organization_number': '5591754279', 'name': 'Avaron AB', 'workplace': 'Avaron AB'}"
-159,"{'phone_number': None, 'email': None, 'url': 'https://jobs.avaron.se', 'organization_number': '5591754279', 'name': 'Avaron AB', 'workplace': 'Avaron'}"
-160,"{'phone_number': None, 'email': None, 'url': 'https://jobs.doktor.se', 'organization_number': '5590580089', 'name': 'Doktorse Nordic AB', 'workplace': 'Doktor.se'}"
-161,"{'phone_number': None, 'email': None, 'url': 'https://jobs.eon.com/', 'organization_number': '5560068420', 'name': 'E.ON Sverige Aktiebolag', 'workplace': 'E.ON Energiinfrastruktur AB'}"
-162,"{'phone_number': None, 'email': None, 'url': 'https://jobs.eon.com/', 'organization_number': '5560068420', 'name': 'E.ON Sverige Aktiebolag', 'workplace': 'E.ON Sverige AB'}"
-163,"{'phone_number': None, 'email': None, 'url': 'https://jobs.eon.com/', 'organization_number': '5560068420', 'name': 'E.On Sverige AB', 'workplace': 'E.ON Energidistribution AB'}"
-164,"{'phone_number': None, 'email': None, 'url': 'https://jobs.eon.com/', 'organization_number': '5560068420', 'name': 'E.On Sverige AB', 'workplace': 'E.ON Energiinfrastruktur AB'}"
-165,"{'phone_number': None, 'email': None, 'url': 'https://jobs.gigstep.se', 'organization_number': '5591878227', 'name': 'Gigstep AB', 'workplace': 'Gigstep '}"
-166,"{'phone_number': None, 'email': None, 'url': 'https://jobs.logikfabriken.se', 'organization_number': '5590389952', 'name': 'Logikfabriken AB', 'workplace': 'Logikfabriken AB'}"
-167,"{'phone_number': None, 'email': None, 'url': 'https://jobs.newminds.se', 'organization_number': '5569908105', 'name': 'New Professional Minds AB', 'workplace': 'New Minds'}"
-168,"{'phone_number': None, 'email': None, 'url': 'https://jobs.nordicinvestin.se', 'organization_number': '5593322125', 'name': 'Nordic Investin Group Aktiebolag', 'workplace': 'Nordic Investin Group'}"
-169,"{'phone_number': None, 'email': None, 'url': 'https://jobs.qlose.io', 'organization_number': '5590462841', 'name': 'QLSE by Qgroup AB', 'workplace': 'Qlose'}"
-170,"{'phone_number': None, 'email': None, 'url': 'https://jobs.qred.com', 'organization_number': '5590089800', 'name': 'Qred Bank AB', 'workplace': 'Qred Bank AB'}"
-171,"{'phone_number': None, 'email': None, 'url': 'https://jobs.swedbank.com', 'organization_number': '5020177753', 'name': 'Swedbank AB', 'workplace': 'Swedbank'}"
-172,"{'phone_number': None, 'email': None, 'url': 'https://jobsemea.syntronic.com', 'organization_number': '5562473305', 'name': 'SYNTRONIC AKTIEBOLAG', 'workplace': 'Syntronic '}"
-173,"{'phone_number': None, 'email': None, 'url': 'https://justeragroup.com/', 'organization_number': '5592760275', 'name': 'Justera Group AB', 'workplace': 'Justera Group'}"
-174,"{'phone_number': None, 'email': None, 'url': 'https://kad.agency/', 'organization_number': '5594243825', 'name': 'KadAgency Global AB', 'workplace': 'KadAgency Global AB'}"
-175,"{'phone_number': None, 'email': None, 'url': 'https://karriar.apotea.se', 'organization_number': '5566516489', 'name': 'Apotea Sverige AB', 'workplace': 'Apotea'}"
-176,"{'phone_number': None, 'email': None, 'url': 'https://karriar.castra.se', 'organization_number': '5569584401', 'name': 'Castra Group AB', 'workplace': 'Castra'}"
-177,"{'phone_number': None, 'email': None, 'url': 'https://karriar.devotum.se', 'organization_number': '5566859293', 'name': 'Devotum AB', 'workplace': 'Devotum '}"
-178,"{'phone_number': None, 'email': None, 'url': 'https://karriar.digitalenta.se', 'organization_number': '5592480486', 'name': 'Digitalenta AB', 'workplace': 'Digitalenta'}"
-179,"{'phone_number': None, 'email': None, 'url': 'https://karriar.newsec.com', 'organization_number': '5563480283', 'name': 'Newsec Property Asset Management Sweden AB', 'workplace': 'Newsec i Sverige'}"
-180,"{'phone_number': None, 'email': None, 'url': 'https://karriar.poolia.se', 'organization_number': '5564267655', 'name': 'Poolia AB', 'workplace': 'Poolia '}"
-181,"{'phone_number': None, 'email': None, 'url': 'https://karriar.vinnergi.se', 'organization_number': '5567137962', 'name': 'Vinnergi AB', 'workplace': 'Vinnergi'}"
-182,"{'phone_number': None, 'email': None, 'url': 'https://karriar.wsp.com', 'organization_number': '5560574880', 'name': 'Wsp Sverige AB', 'workplace': 'WSP Sverige'}"
-183,"{'phone_number': None, 'email': None, 'url': 'https://karriarguiden.se/sv/arbetsgivare/husqvarna-construction-equipment', 'organization_number': '5594868696', 'name': 'Karriärguiden Group Sweden AB', 'workplace': 'Husqvarna Construction Equipment'}"
-184,"{'phone_number': None, 'email': None, 'url': 'https://karriarguiden.se/sv/arbetsgivare/knightec', 'organization_number': '5594868696', 'name': 'Karriärguiden Group Sweden AB', 'workplace': 'Knightec AB'}"
-185,"{'phone_number': None, 'email': None, 'url': 'https://karriarguiden.se/sv/arbetsgivare/ludvig-co', 'organization_number': '5594868696', 'name': 'Karriärguiden Group Sweden AB', 'workplace': 'LUDVIG  CO'}"
-186,"{'phone_number': None, 'email': None, 'url': 'https://lediga-jobb.nexerrecruit.com', 'organization_number': '5569754970', 'name': 'Nexer Recruit AB', 'workplace': 'Nexer Recruit'}"
-187,"{'phone_number': None, 'email': None, 'url': 'https://ledigajobb.bravura.se', 'organization_number': '5567520803', 'name': 'Bravura Sverige AB', 'workplace': 'Bravura'}"
-188,"{'phone_number': None, 'email': None, 'url': 'https://ledigajobb.futuriapeople.se', 'organization_number': '5590582507', 'name': 'Futuria People AB', 'workplace': 'Futuria'}"
-189,"{'phone_number': None, 'email': None, 'url': 'https://leovegasgroup.com/careers/open-positions/', 'organization_number': '5569396459', 'name': 'Gears of Leo AB', 'workplace': 'Gears Of Leo AB'}"
-190,"{'phone_number': None, 'email': None, 'url': 'https://lkab.com/', 'organization_number': '5560015835', 'name': 'Luossavaara-Kiirunavaara AB', 'workplace': 'LKAB'}"
-191,"{'phone_number': None, 'email': None, 'url': 'https://malmo.se/', 'organization_number': '2120001124', 'name': 'MALMÖ KOMMUN', 'workplace': 'Malmö Stad'}"
-192,"{'phone_number': None, 'email': None, 'url': 'https://maxitech.nu', 'organization_number': '5593107765', 'name': 'Maxitech AB', 'workplace': 'Maxitech'}"
-193,"{'phone_number': None, 'email': None, 'url': 'https://meetastudent.com/', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Green Cargo'}"
-194,"{'phone_number': None, 'email': None, 'url': 'https://meetastudent.com/', 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Hirelys kund'}"
-195,"{'phone_number': None, 'email': None, 'url': 'https://mrcbemanning.se/', 'organization_number': '5593762742', 'name': 'MRC Bemanning AB', 'workplace': 'MRC Bemanning AB'}"
-196,"{'phone_number': None, 'email': None, 'url': 'https://mynt.se', 'organization_number': '5591008874', 'name': 'Mynt AB', 'workplace': 'Mynt'}"
-197,"{'phone_number': None, 'email': None, 'url': 'https://nearyou.se', 'organization_number': '5566007273', 'name': 'NearYou Sverige AB', 'workplace': 'NearYou AB'}"
-198,"{'phone_number': None, 'email': None, 'url': 'https://nexergroup.teamtailor.com', 'organization_number': '5564519345', 'name': 'Nexer AB', 'workplace': 'Nexer Group'}"
-199,"{'phone_number': None, 'email': None, 'url': 'https://omatg.se/', 'organization_number': '5561804161', 'name': 'Aktiebolaget Trav och Galopp', 'workplace': 'ATG'}"
-200,"{'phone_number': None, 'email': None, 'url': 'https://openings.incluso.se', 'organization_number': '5590023213', 'name': 'Incluso AB', 'workplace': 'Incluso'}"
-201,"{'phone_number': None, 'email': None, 'url': 'https://qinshift.com', 'organization_number': '5565885935', 'name': 'Qinshift AB', 'workplace': 'Avenga x Qinshift'}"
-202,"{'phone_number': None, 'email': None, 'url': 'https://quest.se/', 'organization_number': '5569456659', 'name': 'Quest Consulting Sverige AB', 'workplace': 'Quest Consulting Sverige AB'}"
-203,"{'phone_number': None, 'email': None, 'url': 'https://randstad.se/job-redirect/9936750c-0980-44ba-a407-38fa96e131c0', 'organization_number': '5562421718', 'name': 'Randstad AB', 'workplace': 'Randstad'}"
-204,"{'phone_number': None, 'email': None, 'url': 'https://rebtel.teamtailor.com', 'organization_number': '5566803622', 'name': 'RebTel Networks AB', 'workplace': 'Rebtel'}"
-205,"{'phone_number': None, 'email': None, 'url': 'https://redeploy.com', 'organization_number': '5590055280', 'name': 'Redeploy AB', 'workplace': 'Redeploy'}"
-206,"{'phone_number': None, 'email': None, 'url': 'https://savr.com/sv', 'organization_number': '5590841093', 'name': 'SAVR AB', 'workplace': 'SAVR '}"
-207,"{'phone_number': None, 'email': None, 'url': 'https://schibsted.teamtailor.com', 'organization_number': '5593433666', 'name': 'Schibsted News Media AB', 'workplace': 'Schibsted'}"
-208,"{'phone_number': None, 'email': None, 'url': 'https://schibstedmedia.com/', 'organization_number': '5594635061', 'name': 'Schibsted Media Products & Technology AB', 'workplace': 'Schibsted'}"
-209,"{'phone_number': None, 'email': None, 'url': 'https://securitas.teamtailor.com', 'organization_number': '5566554670', 'name': 'Securitas Intelligent Services AB', 'workplace': 'Securitas'}"
-210,"{'phone_number': None, 'email': None, 'url': 'https://selectus.se', 'organization_number': '5595196436', 'name': 'Selectus Bemanning AB', 'workplace': 'Selectus'}"
-211,"{'phone_number': None, 'email': None, 'url': 'https://sigma.se/sv/position/?id=profiler-positions-7344', 'organization_number': '5593697302', 'name': 'Sigma Technology Experience AB', 'workplace': 'Sigma Technology'}"
-212,"{'phone_number': None, 'email': None, 'url': 'https://smrtr.io/whC2G', 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA of Sweden AB'}"
-213,"{'phone_number': None, 'email': None, 'url': 'https://synteda.com/', 'organization_number': '5591793178', 'name': 'Synteda AB', 'workplace': 'Synteda AB'}"
-214,"{'phone_number': None, 'email': None, 'url': 'https://talent.zetterholmpartners.se', 'organization_number': '5595218818', 'name': 'Zetterholm & Partners AB', 'workplace': 'Zetterholm & Partners AB '}"
-215,"{'phone_number': None, 'email': None, 'url': 'https://techtalent.nexergroup.com', 'organization_number': '5569754962', 'name': 'Nexer Tech Talent AB', 'workplace': 'NEXER TECH TALENT'}"
-216,"{'phone_number': None, 'email': None, 'url': 'https://telavox.com/', 'organization_number': '5566007786', 'name': 'Telavox AB', 'workplace': 'Telavox'}"
-217,"{'phone_number': None, 'email': None, 'url': 'https://tendium.ai', 'organization_number': '5591696843', 'name': 'Tendium AB', 'workplace': 'Tendium'}"
-218,"{'phone_number': None, 'email': None, 'url': 'https://ubm.se/jobba-hos-oss', 'organization_number': '2021007071', 'name': 'UTBETALNINGSMYNDIGHETEN', 'workplace': 'Utbetalningsmyndigheten'}"
-219,"{'phone_number': None, 'email': None, 'url': 'https://veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Malmo'}"
-220,"{'phone_number': None, 'email': None, 'url': 'https://veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Malmö'}"
-221,"{'phone_number': None, 'email': None, 'url': 'https://veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Solna'}"
-222,"{'phone_number': None, 'email': None, 'url': 'https://veritaz.se', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Stockholm'}"
-223,"{'phone_number': None, 'email': None, 'url': 'https://veritaz.se/', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Stockholm'}"
-224,"{'phone_number': None, 'email': None, 'url': 'https://vntrs.com/', 'organization_number': '5590708417', 'name': 'VNTRS Consulting AB', 'workplace': 'VNTRS - Venture Studio'}"
-225,"{'phone_number': None, 'email': None, 'url': 'https://voyado.com', 'organization_number': '5567870208', 'name': 'Voyado AB', 'workplace': 'Voyado'}"
-226,"{'phone_number': None, 'email': None, 'url': 'https://work.essgroup.se', 'organization_number': '5567108047', 'name': 'ESS Hotel Group AB', 'workplace': 'ESS Group'}"
-227,"{'phone_number': None, 'email': None, 'url': 'https://www.acast.com/sv', 'organization_number': '5569468498', 'name': 'Acast AB (publ)', 'workplace': 'Acast AB publ'}"
-228,"{'phone_number': None, 'email': None, 'url': 'https://www.afry.com', 'organization_number': '5561206474', 'name': 'AFRY AB', 'workplace': 'AFRY'}"
-229,"{'phone_number': None, 'email': None, 'url': 'https://www.akkodis.se/', 'organization_number': '5566940044', 'name': 'Akkodis Sweden AB', 'workplace': 'Akkodis'}"
-230,"{'phone_number': None, 'email': None, 'url': 'https://www.amazon.jobs/en/jobs/2671427', 'organization_number': '5568333503', 'name': 'Amazon Data Services Sweden AB', 'workplace': 'Amazon Web Services Sweden AB'}"
-231,"{'phone_number': None, 'email': None, 'url': 'https://www.amazon.jobs/en/jobs/2895259/', 'organization_number': '5568333503', 'name': 'Amazon Data Services Sweden AB', 'workplace': 'Amazon Web Services Sweden AB'}"
-232,"{'phone_number': None, 'email': None, 'url': 'https://www.atalenttech.se/', 'organization_number': '5566817143', 'name': 'A-Talent Tech Management Sweden AB', 'workplace': 'A-Talent Tech AB'}"
-233,"{'phone_number': None, 'email': None, 'url': 'https://www.auracloud.com', 'organization_number': '5591978746', 'name': 'Aura Cloud AB', 'workplace': 'Aura Cloud AB'}"
-234,"{'phone_number': None, 'email': None, 'url': 'https://www.av.se/', 'organization_number': '2021002148', 'name': 'ARBETSMILJÖVERKET', 'workplace': 'Arbetsmiljöverket'}"
-235,"{'phone_number': None, 'email': None, 'url': 'https://www.boliden.com', 'organization_number': '5562316850', 'name': 'Boliden Mineral AB', 'workplace': 'Boliden Mineral AB, Garpenberg'}"
-236,"{'phone_number': None, 'email': None, 'url': 'https://www.bygghemma.se', 'organization_number': '5566894282', 'name': 'Bygghemma Sverige AB', 'workplace': 'Bygghemma'}"
-237,"{'phone_number': None, 'email': None, 'url': 'https://www.columbusglobal.com', 'organization_number': '5568177124', 'name': 'Columbus Sweden AB', 'workplace': 'Columbus Sweden, Poland, Germany & Czech Republic'}"
-238,"{'phone_number': None, 'email': None, 'url': 'https://www.coor.com/', 'organization_number': '5560846783', 'name': 'Coor Service Management AB', 'workplace': 'Coor Group'}"
-239,"{'phone_number': None, 'email': None, 'url': 'https://www.digitalenta.se', 'organization_number': '5592480486', 'name': 'Digitalenta AB', 'workplace': 'Digitalenta'}"
-240,"{'phone_number': None, 'email': None, 'url': 'https://www.dometic.com/en-se/outdoor', 'organization_number': '5566777370', 'name': 'Dometic Holding AB', 'workplace': 'Dometic'}"
-241,"{'phone_number': None, 'email': None, 'url': 'https://www.dynava.com/sv-se/', 'organization_number': '5564337417', 'name': 'Dynava AB', 'workplace': 'Dynava AB'}"
-242,"{'phone_number': None, 'email': None, 'url': 'https://www.eccera.com/', 'organization_number': '5567183693', 'name': 'Eccera Professionals AB', 'workplace': 'Eccera Professionals AB'}"
-243,"{'phone_number': None, 'email': None, 'url': 'https://www.eeze.nu/', 'organization_number': '5590514393', 'name': 'Eeze Consulting AB', 'workplace': 'EEZE'}"
-244,"{'phone_number': None, 'email': None, 'url': 'https://www.engage2ace.se', 'organization_number': '5591574826', 'name': 'Recruit Partner Nordic AB', 'workplace': 'Recruit Partner Nordic AB'}"
-245,"{'phone_number': None, 'email': None, 'url': 'https://www.envoketalent.com/', 'organization_number': '5591674436', 'name': 'Envoke Talent AB', 'workplace': 'Envoke Talent AB'}"
-246,"{'phone_number': None, 'email': None, 'url': 'https://www.epirocgroup.com', 'organization_number': '5560779018', 'name': 'Epiroc Rock Drills Aktiebolag', 'workplace': 'Epiroc'}"
-247,"{'phone_number': None, 'email': None, 'url': 'https://www.exeger.com/', 'organization_number': '5590736806', 'name': 'Exeger Operations AB', 'workplace': 'Exeger'}"
-248,"{'phone_number': None, 'email': None, 'url': 'https://www.fagerhult.com/sv/', 'organization_number': '5563218659', 'name': 'Fagerhults Belysning AB', 'workplace': 'Fagerhult'}"
-249,"{'phone_number': None, 'email': None, 'url': 'https://www.forsakringskassan.se/', 'organization_number': '2021005521', 'name': 'FÖRSÄKRINGSKASSAN', 'workplace': 'Försäkringskassan'}"
-250,"{'phone_number': None, 'email': None, 'url': 'https://www.framtiden.com', 'organization_number': '5566865142', 'name': 'Framtiden i Sverige AB', 'workplace': 'Framtiden AB'}"
-251,"{'phone_number': None, 'email': None, 'url': 'https://www.gigstep.se/', 'organization_number': '5591878227', 'name': 'Gigstep AB', 'workplace': 'Gigstep '}"
-252,"{'phone_number': None, 'email': None, 'url': 'https://www.globallogic.com/about/locations/sweden/', 'organization_number': '5590422035', 'name': 'GlobalLogic Sweden AB', 'workplace': 'GlobalLogic Sweden AB'}"
-253,"{'phone_number': None, 'email': None, 'url': 'https://www.happygroup.se/annonser/data12871', 'organization_number': '5591519458', 'name': 'Happy Group AB', 'workplace': 'Happy Group AB'}"
-254,"{'phone_number': None, 'email': None, 'url': 'https://www.holmen.com/', 'organization_number': '5560013301', 'name': 'Holmen Aktiebolag', 'workplace': 'Holmen AB'}"
-255,"{'phone_number': None, 'email': None, 'url': 'https://www.hykmann.com/careers/jobs/3145ed6d-4cc6-4aa0-9f1b-36147ddff226', 'organization_number': '5594904012', 'name': 'Hykmann Global Business Solutions AB', 'workplace': 'Malmö'}"
-256,"{'phone_number': None, 'email': None, 'url': 'https://www.ibm.com/us-en', 'organization_number': '5590217260', 'name': 'IBM Client Innovation Center Sweden AB', 'workplace': 'IBM Client Innovation Center Sweden AB'}"
-257,"{'phone_number': None, 'email': None, 'url': 'https://www.imployy.com', 'organization_number': '5594984113', 'name': 'Imployy AB', 'workplace': 'Imployy AB'}"
-258,"{'phone_number': None, 'email': None, 'url': 'https://www.irayitsolutions.com/', 'organization_number': '5594173600', 'name': 'I-Ray IT Solutions AB', 'workplace': 'I-Ray IT Solutions AB'}"
-259,"{'phone_number': None, 'email': None, 'url': 'https://www.ivo.se/', 'organization_number': '2021006537', 'name': 'Inspektionen För Vård och Omsorg', 'workplace': 'https://www.ivo.se/'}"
-260,"{'phone_number': None, 'email': None, 'url': 'https://www.ivo.se/om-ivo/arbeta-hos-oss/lediga-jobb/', 'organization_number': '2021006537', 'name': 'Inspektionen För Vård och Omsorg', 'workplace': 'Inspektionen för vård och omsorg IVO'}"
-261,"{'phone_number': None, 'email': None, 'url': 'https://www.jm.se/', 'organization_number': '5567664312', 'name': 'Level Recruitment AB', 'workplace': 'JM AB'}"
-262,"{'phone_number': None, 'email': None, 'url': 'https://www.jobsolution.se/', 'organization_number': '5594367608', 'name': 'Job Solution Sweden Consulting AB', 'workplace': 'Job Solution Sweden Consulting AB'}"
-263,"{'phone_number': None, 'email': None, 'url': 'https://www.jointacademy.com/se/sv/sa-fungerar-det/', 'organization_number': '5569419210', 'name': 'Arthro Therapeutics AB', 'workplace': 'Joint Academy '}"
-264,"{'phone_number': None, 'email': None, 'url': 'https://www.kambi.com', 'organization_number': '5568138589', 'name': 'Kambi Sweden AB', 'workplace': 'Kambi Sweden AB'}"
-265,"{'phone_number': None, 'email': None, 'url': 'https://www.kambi.com/', 'organization_number': '5568138589', 'name': 'Kambi Sweden AB', 'workplace': 'Kambi Sweden AB'}"
-266,"{'phone_number': None, 'email': None, 'url': 'https://www.karlskogaenergi.se/', 'organization_number': '5565074126', 'name': 'Karlskoga Energi och Miljö AB', 'workplace': 'Karlskoga Energi & Miljö'}"
-267,"{'phone_number': None, 'email': None, 'url': 'https://www.kirbygroup.com/', 'organization_number': '5592407505', 'name': 'KGE (Sweden) AB', 'workplace': 'Main Office'}"
-268,"{'phone_number': None, 'email': None, 'url': 'https://www.knowit.se', 'organization_number': '5563910354', 'name': 'Knowit AB (Publ)', 'workplace': 'Knowit Sweden'}"
-269,"{'phone_number': None, 'email': None, 'url': 'https://www.kth.se/om/work-at-kth/lediga-jobb', 'organization_number': '2021003054', 'name': 'KUNGLIGA TEKNISKA HÖGSKOLAN', 'workplace': 'Kungliga Tekniska högskolan,  Verksamhetsstödet vid KTH'}"
-270,"{'phone_number': None, 'email': None, 'url': 'https://www.lansforsakringar.se/stockholm/privat/', 'organization_number': '5020026265', 'name': 'Länsförsäkringar Stockholm', 'workplace': 'LF Stockholm'}"
-271,"{'phone_number': None, 'email': None, 'url': 'https://www.lendo.group/', 'organization_number': '5565369500', 'name': 'Schibsted Sverige AB', 'workplace': 'Lendo'}"
-272,"{'phone_number': None, 'email': None, 'url': 'https://www.motatos.com/', 'organization_number': '5569016354', 'name': 'Matsmart in Scandinavia AB', 'workplace': 'Matsmart-Motatos'}"
-273,"{'phone_number': None, 'email': None, 'url': 'https://www.multimind.se/', 'organization_number': '5566183686', 'name': 'MultiMind Holding AB', 'workplace': 'Kungsgatan 66 111 22 Stockholm'}"
-274,"{'phone_number': None, 'email': None, 'url': 'https://www.multimind.se/', 'organization_number': '5567829931', 'name': 'MultiMind Bemanning AB', 'workplace': 'MultiMind Bemanning AB'}"
-275,"{'phone_number': None, 'email': None, 'url': 'https://www.mynt.com/', 'organization_number': '5591008874', 'name': 'Mynt AB', 'workplace': 'Mynt'}"
-276,"{'phone_number': None, 'email': None, 'url': 'https://www.noba.bank/', 'organization_number': '5566477286', 'name': 'NOBA Bank Group AB (publ)', 'workplace': 'NOBA BANK GROUP'}"
-277,"{'phone_number': None, 'email': None, 'url': 'https://www.nordea.com/en/careers/open-jobs', 'organization_number': '5164111683', 'name': 'NORDEA BANK ABP, FILIAL I SVERIGE', 'workplace': 'Nordea Bank Abp Filial i Sverige'}"
-278,"{'phone_number': None, 'email': None, 'url': 'https://www.nordea.com/en/careers/open-jobs', 'organization_number': '5164111683', 'name': 'Nordea Bank Abp, Filial i Sverige', 'workplace': 'Nordea Bank Abp Filial i Sverige'}"
-279,"{'phone_number': None, 'email': None, 'url': 'https://www.norionbank.se/', 'organization_number': '5565970513', 'name': 'Norion Bank AB', 'workplace': 'Norion Bank Group'}"
-280,"{'phone_number': None, 'email': None, 'url': 'https://www.norrbotten.se/', 'organization_number': '2321000230', 'name': 'REGION NORRBOTTEN', 'workplace': 'Region Norrbotten'}"
-281,"{'phone_number': None, 'email': None, 'url': 'https://www.northmill.com/international/', 'organization_number': '5567094866', 'name': 'Northmill Bank AB', 'workplace': 'Northmill'}"
-282,"{'phone_number': None, 'email': None, 'url': 'https://www.postnord.com/', 'organization_number': '5561286559', 'name': 'PostNord Group AB', 'workplace': 'PostNord Group'}"
-283,"{'phone_number': None, 'email': None, 'url': 'https://www.preem.com/', 'organization_number': '5560726977', 'name': 'Preem AB', 'workplace': 'Preem AB'}"
-284,"{'phone_number': None, 'email': None, 'url': 'https://www.redeploy.com/', 'organization_number': '5590055280', 'name': 'Redeploy AB', 'workplace': 'Redeploy AB'}"
-285,"{'phone_number': None, 'email': None, 'url': 'https://www.regiondalarna.se', 'organization_number': '2321000180', 'name': 'REGION DALARNA', 'workplace': 'RsF, K o B, Regionfastighet, Hälpmedel, Region utv'}"
-286,"{'phone_number': None, 'email': None, 'url': 'https://www.regionstockholm.se/jobb-1/Lediga-jobb/#!/', 'organization_number': '2321000016', 'name': 'REGION STOCKHOLM', 'workplace': 'Karolinska Universitetssjukhuset, Avdelning Datalager och applikationsdrift'}"
-287,"{'phone_number': None, 'email': None, 'url': 'https://www.regionstockholm.se/jobb/lediga-jobb/', 'organization_number': '2321000016', 'name': 'REGION STOCKHOLM', 'workplace': 'Karolinska Universitetssjukhuset, Avdelning Datalager & app.utveckling'}"
-288,"{'phone_number': None, 'email': None, 'url': 'https://www.resursbank.se/', 'organization_number': '5164010208', 'name': 'Resurs Bank AB', 'workplace': 'Resurs Bank'}"
-289,"{'phone_number': None, 'email': None, 'url': 'https://www.ri.se/', 'organization_number': '5564646874', 'name': 'RISE Research Institutes of Sweden AB', 'workplace': 'RISE Research Institutes of Sweden AB'}"
-290,"{'phone_number': None, 'email': None, 'url': 'https://www.riksbank.se/', 'organization_number': '2021002684', 'name': 'SVERIGES RIKSBANK', 'workplace': 'Riksbanken'}"
-291,"{'phone_number': None, 'email': None, 'url': 'https://www.sigma.se', 'organization_number': '5593697302', 'name': 'Sigma Technology Experience AB', 'workplace': 'Sigma Technology Experience'}"
-292,"{'phone_number': None, 'email': None, 'url': 'https://www.sigmaembeddedyora.com/', 'organization_number': '5593121550', 'name': 'Sigma Embedded Engineering Future AB', 'workplace': 'Sigma Embedded Engineering Future AB'}"
-293,"{'phone_number': None, 'email': None, 'url': 'https://www.skandia.se/', 'organization_number': '5164060948', 'name': 'Livförsäkringsbolaget Skandia, Ömsesidigt', 'workplace': 'Skandia'}"
-294,"{'phone_number': None, 'email': None, 'url': 'https://www.skatteverket.se/omoss/jobbahososs/ledigajobb.4.3a2a542410ab40a421c80005924.html', 'organization_number': '2021005448', 'name': 'Skatteverket', 'workplace': 'Skatteverket'}"
-295,"{'phone_number': None, 'email': None, 'url': 'https://www.soderbergpartners.se/', 'organization_number': '5566599964', 'name': 'Po Söderberg & Partner AB', 'workplace': 'Söderberg & Partners'}"
-296,"{'phone_number': None, 'email': None, 'url': 'https://www.sodra.com/', 'organization_number': '7295003789', 'name': 'Södra Skogsägarna ekonomisk fören', 'workplace': 'Södra'}"
-297,"{'phone_number': None, 'email': None, 'url': 'https://www.sogeti.se/', 'organization_number': '5566314687', 'name': 'Sogeti Sverige AB', 'workplace': 'Sogeti'}"
-298,"{'phone_number': None, 'email': None, 'url': 'https://www.soundtrack.io/', 'organization_number': '5569220014', 'name': 'Soundtrack Technologies Sweden AB', 'workplace': 'Soundtrack'}"
-299,"{'phone_number': None, 'email': None, 'url': 'https://www.swaysourcing.com', 'organization_number': '5593607517', 'name': 'Sway Sourcing Sweden AB', 'workplace': 'Sway Sourcing'}"
-300,"{'phone_number': None, 'email': None, 'url': 'https://www.swaysourcing.com', 'organization_number': '5593607517', 'name': 'Sway Sourcing Sweden Aktiebolag', 'workplace': 'Sway Sourcing'}"
-301,"{'phone_number': None, 'email': None, 'url': 'https://www.talangbron.se/', 'organization_number': '5592373483', 'name': 'Talangbron Sverige AB', 'workplace': 'Talangbron Sverige AB'}"
-302,"{'phone_number': None, 'email': None, 'url': 'https://www.techrytera.se', 'organization_number': '5595683623', 'name': 'Techrytera AB', 'workplace': 'Techrytera AB'}"
-303,"{'phone_number': None, 'email': None, 'url': 'https://www.techstersolutions.se', 'organization_number': '5591631659', 'name': 'Techster Solutions AB', 'workplace': 'Techster Solutions'}"
-304,"{'phone_number': None, 'email': None, 'url': 'https://www.tele2.com/', 'organization_number': '5562675164', 'name': 'Tele2 Sverige AB', 'workplace': 'Tele2 Sweden AB'}"
-305,"{'phone_number': None, 'email': None, 'url': 'https://www.telenor.se/jobb', 'organization_number': '5564210309', 'name': 'Telenor Sverige AB', 'workplace': 'Telenor Sweden'}"
-306,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'TNG Group AB', 'workplace': 'Ada Digital'}"
-307,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'TNG Group AB', 'workplace': 'Max Matthiessen'}"
-308,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'TNG Group AB', 'workplace': 'Öresundskraft'}"
-309,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'Tng Group AB', 'workplace': 'Ada Digital'}"
-310,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'Tng Group AB', 'workplace': 'Alecta'}"
-311,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'Tng Group AB', 'workplace': 'TNG Group AB'}"
-312,"{'phone_number': None, 'email': None, 'url': 'https://www.tng.se/', 'organization_number': '5566482781', 'name': 'Tng Group AB', 'workplace': 'Öresundskraft'}"
-313,"{'phone_number': None, 'email': None, 'url': 'https://www.togethertech.com/', 'organization_number': '5565764668', 'name': 'Together Tech AB', 'workplace': 'Together Tech'}"
-314,"{'phone_number': None, 'email': None, 'url': 'https://www.tullverket.se/sv/privat', 'organization_number': '2021000969', 'name': 'TULLVERKET', 'workplace': 'Tullverket'}"
-315,"{'phone_number': None, 'email': None, 'url': 'https://www.valleyrecruitment.se', 'organization_number': '5592777980', 'name': 'Valley Recruitment AB', 'workplace': 'Valley Recruitment AB'}"
-316,"{'phone_number': None, 'email': None, 'url': 'https://www.veritaz.se/', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Solna'}"
-317,"{'phone_number': None, 'email': None, 'url': 'https://www.veritaz.se/', 'organization_number': '5592500705', 'name': 'Veritaz AB', 'workplace': 'Stockholm'}"
-318,"{'phone_number': None, 'email': None, 'url': 'https://www.viaplaygroup.com/', 'organization_number': '5563047041', 'name': 'Viaplay Group Sweden AB', 'workplace': 'Viaplay Group'}"
-319,"{'phone_number': None, 'email': None, 'url': 'https://www.vipas.se', 'organization_number': '5594482472', 'name': 'VIPAS AB', 'workplace': 'Vipas AB'}"
-320,"{'phone_number': None, 'email': None, 'url': 'https://www.voi.com/', 'organization_number': '5591602999', 'name': 'Voi Technology AB', 'workplace': 'Voi Technology'}"
-321,"{'phone_number': None, 'email': None, 'url': 'https://www.volvocars.com/', 'organization_number': '5560743089', 'name': 'Volvo Personvagnar AB', 'workplace': 'Volvo Car Corporation'}"
-322,"{'phone_number': None, 'email': None, 'url': 'https://www.volvocars.com/', 'organization_number': '5560743089', 'name': 'Volvo Personvagnar Aktiebolag', 'workplace': 'Volvo Car Corporation'}"
-323,"{'phone_number': None, 'email': None, 'url': 'https://xxlsverige.teamtailor.com', 'organization_number': '5566850623', 'name': 'XXL Sport & Vildmark AB', 'workplace': 'XXL Sverige'}"
-324,"{'phone_number': None, 'email': None, 'url': 'https://xxlsverige.teamtailor.com', 'organization_number': '5566850623', 'name': 'Xxl Sport & Vildmark AB', 'workplace': 'XXL Sverige'}"
-325,"{'phone_number': None, 'email': None, 'url': 'itera.com', 'organization_number': '5567269831', 'name': 'Itera Sverige AB', 'workplace': 'Itera Sverige AB'}"
-326,"{'phone_number': None, 'email': None, 'url': 'multiply.se', 'organization_number': '5569193500', 'name': 'Multiply Teknik & IT AB', 'workplace': 'Multiply Teknik & IT AB'}"
-327,"{'phone_number': None, 'email': None, 'url': 'scrl.com', 'organization_number': '5590655048', 'name': 'Appostrophe AB', 'workplace': 'Appostrophe AB'}"
-328,"{'phone_number': None, 'email': None, 'url': 'www.2mnordic.com', 'organization_number': '5565938973', 'name': '2MNordic IT Consulting AB', 'workplace': 'Malmö'}"
-329,"{'phone_number': None, 'email': None, 'url': 'www.2mnordic.com', 'organization_number': '5565938973', 'name': '2Mnordic IT Consulting AB', 'workplace': 'Helsingborg'}"
-330,"{'phone_number': None, 'email': None, 'url': 'www.2mnordic.com', 'organization_number': '5565938973', 'name': '2Mnordic IT Consulting AB', 'workplace': 'Malmö'}"
-331,"{'phone_number': None, 'email': None, 'url': 'www.afry.com', 'organization_number': '5561206474', 'name': 'AFRY AB', 'workplace': 'AFRY'}"
-332,"{'phone_number': None, 'email': None, 'url': 'www.armabeconsulting.com', 'organization_number': '5569860546', 'name': 'Armabe Consulting AB', 'workplace': 'Karolinska'}"
-333,"{'phone_number': None, 'email': None, 'url': 'www.asciendo.ai', 'organization_number': '5593378465', 'name': 'Asciendo Data Science Consulting AB', 'workplace': 'Asciendo Data Science Consulting AB'}"
-334,"{'phone_number': None, 'email': None, 'url': 'www.brixo.se', 'organization_number': '5569789273', 'name': 'Brixo AB', 'workplace': 'Brixo AB'}"
-335,"{'phone_number': None, 'email': None, 'url': 'www.broccoli.se', 'organization_number': '5566766308', 'name': 'Broccoli Engineering AB', 'workplace': 'Broccoli Engineering AB'}"
-336,"{'phone_number': None, 'email': None, 'url': 'www.bytsolutions.net', 'organization_number': '5593177552', 'name': 'Byt Solutions AB', 'workplace': 'Byt Solutions AB'}"
-337,"{'phone_number': None, 'email': None, 'url': 'www.camurus.com', 'organization_number': '5562765189', 'name': 'Technogarden AB', 'workplace': 'IT Data Engineer'}"
-338,"{'phone_number': None, 'email': None, 'url': 'www.chas.se', 'organization_number': '5567264758', 'name': 'Chas Visual Management AB', 'workplace': 'Chas Consulting AB'}"
-339,"{'phone_number': None, 'email': None, 'url': 'www.chas.se', 'organization_number': '5567264758', 'name': 'Chas visual management AB', 'workplace': 'Chas Consulting AB'}"
-340,"{'phone_number': None, 'email': None, 'url': 'www.checkwatt.se', 'organization_number': '5568249014', 'name': 'Checkwatt AB', 'workplace': 'CheckWatt Göteborg'}"
-341,"{'phone_number': None, 'email': None, 'url': 'www.cubane.se', 'organization_number': '5569703597', 'name': 'Cubane Solutions AB', 'workplace': 'Nörrköping/Finspang'}"
-342,"{'phone_number': None, 'email': None, 'url': 'www.cubane.se', 'organization_number': '5569703597', 'name': 'Cubane Solutions AB', 'workplace': 'Stockholm '}"
-343,"{'phone_number': None, 'email': None, 'url': 'www.cuelebre.se', 'organization_number': '5592063191', 'name': 'Cuelebre AB', 'workplace': 'Cuelebre AB'}"
-344,"{'phone_number': None, 'email': None, 'url': 'www.cyberway.se', 'organization_number': '5594777608', 'name': 'Cyberway AB', 'workplace': 'Cyberway AB'}"
-345,"{'phone_number': None, 'email': None, 'url': 'www.eccera.com', 'organization_number': '5567183693', 'name': 'Eccera Professionals AB', 'workplace': 'Eccera Professionals AB'}"
-346,"{'phone_number': None, 'email': None, 'url': 'www.equinix.com', 'organization_number': '5565726816', 'name': 'Equinix (Sweden) AB', 'workplace': 'Equinix (Sweden) AB'}"
-347,"{'phone_number': None, 'email': None, 'url': 'www.ericsson.com', 'organization_number': '5560566258', 'name': 'ERICSSON AB', 'workplace': 'Ericsson AB'}"
-348,"{'phone_number': None, 'email': None, 'url': 'www.ericsson.com', 'organization_number': '5560566258', 'name': 'Ericsson AB', 'workplace': 'Ericsson AB'}"
-349,"{'phone_number': None, 'email': None, 'url': 'www.estpopulo.com', 'organization_number': '5569401846', 'name': 'Double AB', 'workplace': 'Est Populo'}"
-350,"{'phone_number': None, 'email': None, 'url': 'www.friday.se', 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday'}"
-351,"{'phone_number': None, 'email': None, 'url': 'www.ikea.com', 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA of Sweden'}"
-352,"{'phone_number': None, 'email': None, 'url': 'www.integroconsulting.se', 'organization_number': '5593074866', 'name': 'Integro Consulting AB', 'workplace': 'Göteborg'}"
-353,"{'phone_number': None, 'email': None, 'url': 'www.ivisys.com', 'organization_number': '5568037898', 'name': 'Ivisys Sweden AB', 'workplace': 'Ivisys Sweden AB'}"
-354,"{'phone_number': None, 'email': None, 'url': 'www.lysio.se', 'organization_number': '5568834757', 'name': 'Lysio Research AB', 'workplace': 'Lysio Research AB'}"
-355,"{'phone_number': None, 'email': None, 'url': 'www.lysio.se', 'organization_number': '5568834757', 'name': 'Lysio Research AB', 'workplace': 'Lysio Research Lund'}"
-356,"{'phone_number': None, 'email': None, 'url': 'www.nordea.com', 'organization_number': '5164111683', 'name': 'Nordea Bank Abp, Filial i Sverige', 'workplace': 'Nordea'}"
-357,"{'phone_number': None, 'email': None, 'url': 'www.polar-light-technologies.com', 'organization_number': '5569929507', 'name': 'Polar Light Technologies AB', 'workplace': 'Polar Light Technologies AB'}"
-358,"{'phone_number': None, 'email': None, 'url': 'www.scania.com', 'organization_number': '5560840976', 'name': 'Scania CV AB', 'workplace': 'Scania CV AB'}"
-359,"{'phone_number': None, 'email': None, 'url': 'www.silverspin.com', 'organization_number': '5569267650', 'name': 'Silverspin AB', 'workplace': 'Silverspin AB'}"
-360,"{'phone_number': None, 'email': None, 'url': 'www.techtalents.se', 'organization_number': '5591906689', 'name': 'Tech Talents Consulting i Sverige AB', 'workplace': 'Tech Talents Consulting i Sverige AB'}"
-361,"{'phone_number': None, 'email': None, 'url': 'www.tekkli.com', 'organization_number': '5593814881', 'name': 'Tekkli AB', 'workplace': 'Tekkli AB'}"
-362,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021003054', 'name': 'Kungliga Tekniska Högskolan', 'workplace': 'Kungliga Tekniska högskolan,  Verksamhetsstödet vid KTH'}"
-363,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021004235', 'name': 'FINANSINSPEKTIONEN', 'workplace': 'Finansinspektionen'}"
-364,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021004235', 'name': 'Finansinspektionen', 'workplace': 'Finansinspektionen'}"
-365,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021005448', 'name': 'Skatteverket', 'workplace': 'Skatteverket'}"
-366,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021006255', 'name': 'Pensionsmyndigheten', 'workplace': 'Pensionsmyndigheten'}"
-367,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021006594', 'name': 'Säkerhetspolisen', 'workplace': 'Säkerhetspolisen'}"
-368,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2021007071', 'name': 'UTBETALNINGSMYNDIGHETEN', 'workplace': 'Utbetalningsmyndigheten'}"
-369,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2120000043', 'name': 'Järfälla kommun', 'workplace': 'Järfälla kommun, DIIT avdelningen'}"
-370,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2120001132', 'name': 'Lunds kommun', 'workplace': 'Kommunkontoret'}"
-371,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2120001215', 'name': 'Halmstads kommun', 'workplace': 'Halmstads kommun, IT-Service'}"
-372,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2120002643', 'name': 'Skellefteå kommun', 'workplace': 'Skellefteå kommun, Support och lokaler'}"
-373,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2321000024', 'name': 'REGION UPPSALA', 'workplace': 'Region Uppsala'}"
-374,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '2321000255', 'name': 'REGION SKÅNE', 'workplace': 'Region Skåne, Digitalisering IT och MT'}"
-375,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5020177753', 'name': 'Swedbank AB', 'workplace': 'Swedbank'}"
-376,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5020329081', 'name': 'Skandinaviska Enskilda Banken AB', 'workplace': 'SEB Arenastaden'}"
-377,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164010190', 'name': 'ICA Banken AB', 'workplace': 'Huvudkontor'}"
-378,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164010190', 'name': 'ICA Banken AB', 'workplace': 'ICA BANKEN AB'}"
-379,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164018102', 'name': 'If Skadeförsäkring AB (publ)', 'workplace': 'If Skadeförsäkring AB'}"
-380,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164038662', 'name': 'Trygg-Hansa Försäkring filial', 'workplace': 'Trygg-Hansa Försäkring filial'}"
-381,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164045956', 'name': 'Aurenav Sweden Filial av Aurenav Llc USA', 'workplace': 'Aurenav LLC'}"
-382,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164060807', 'name': 'Marginalen Bank Bankaktiebolag', 'workplace': 'Marginalen Bank'}"
-383,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5164134008', 'name': 'Gemkom Engineering and Machinery Filial', 'workplace': 'Gemkom Engineering & Machinery Filial'}"
-384,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560005331', 'name': 'Husqvarna AB', 'workplace': 'Husqvarna AB'}"
-385,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560015835', 'name': 'Luossavaara-Kiirunavaara AB', 'workplace': 'Kiruna'}"
-386,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560015835', 'name': 'Luossavaara-Kiirunavaara Aktiebolag', 'workplace': 'Luleå'}"
-387,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560028325', 'name': 'Aller Media AB', 'workplace': 'Aller Media AB'}"
-388,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560094178', 'name': 'AB Electrolux', 'workplace': 'Electrolux IT Solutions AB (556095-0197)'}"
-389,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560094178', 'name': 'Aktiebolaget Electrolux', 'workplace': 'Electrolux IT Solutions AB (556095-0197)'}"
-390,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560168642', 'name': 'Alfa Laval Technologies AB', 'workplace': 'Alfa Laval Technologies AB'}"
-391,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560168642', 'name': 'Alfa Laval Technologies AB', 'workplace': 'Alfa Laval'}"
-392,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560210261', 'name': 'ICA SVERIGE AB', 'workplace': 'ICA Sverige'}"
-393,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560295197', 'name': 'VOLVO BUSINESS SERVICES AKTIEBOLAG', 'workplace': 'Volvo Group'}"
-394,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560295197', 'name': 'Volvo Business Services AB', 'workplace': 'Group Trucks Technology'}"
-395,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560295197', 'name': 'Volvo Business Services AB', 'workplace': 'Volvo Group Digital & IT '}"
-396,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560295197', 'name': 'Volvo Business Services AB', 'workplace': 'Volvo Group'}"
-397,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560297029', 'name': 'Hitachi Energy Sweden AB', 'workplace': 'Hitachi Energy, HVDC'}"
-398,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560297029', 'name': 'Hitachi Energy Sweden AB', 'workplace': 'Hitachi Energy, Ludvika'}"
-399,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560339086', 'name': 'Skanska Sverige AB', 'workplace': 'Skanska Sverige'}"
-400,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560360793', 'name': 'SAAB AB', 'workplace': 'Saab AB'}"
-401,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560360793', 'name': 'SAAB AB', 'workplace': 'Saab'}"
-402,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560360793', 'name': 'SAAB Aktiebolag', 'workplace': 'Saab'}"
-403,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560362138', 'name': 'Vattenfall AB', 'workplace': 'Solna - Vattenfall'}"
-404,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560362138', 'name': 'Vattenfall AB', 'workplace': 'Stockholm - Vattenfall'}"
-405,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560362138', 'name': 'Vattenfall AB', 'workplace': 'Stockholm'}"
-406,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560462755', 'name': 'Uddeholms AB', 'workplace': 'Uddeholms AB'}"
-407,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560500398', 'name': 'AB Tetra Pak', 'workplace': 'TETRA PAK'}"
-408,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560535873', 'name': 'Ernst & Young AB', 'workplace': 'Ernst & Young AB'}"
-409,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560566258', 'name': 'Ericsson AB', 'workplace': 'Ericsson'}"
-410,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560589094', 'name': 'Alstom Transport AB', 'workplace': 'Alstom Rail Sweden'}"
-411,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560593575', 'name': 'ASSA ABLOY AB', 'workplace': 'ASSA ABLOY Entrance Systems AB'}"
-412,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560701715', 'name': 'H & M Hennes & Mauritz GBC AB', 'workplace': 'H & M Hennes & Mauritz Gbc AB'}"
-413,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560701715', 'name': 'H & M Hennes & Mauritz Gbc AB', 'workplace': 'ARKET Head Office '}"
-414,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560701715', 'name': 'H & M Hennes & Mauritz Gbc AB', 'workplace': 'Ekonomi/Logistik'}"
-415,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560701715', 'name': 'H & M Hennes & Mauritz Gbc AB', 'workplace': 'H & M Hennes & Mauritz Gbc AB'}"
-416,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560701715', 'name': 'H & M Hennes & Mauritz Gbc AB', 'workplace': 'H&M Group'}"
-417,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA Components'}"
-418,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560747551', 'name': 'IKEA of Sweden AB', 'workplace': 'IKEA of Sweden AB'}"
-419,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560786708', 'name': 'Pågen AB', 'workplace': 'Pågen AB'}"
-420,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560840976', 'name': 'SCANIA CV AKTIEBOLAG', 'workplace': 'Scania CV AB'}"
-421,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560840976', 'name': 'Scania CV AB', 'workplace': 'Scania CV AB'}"
-422,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560840976', 'name': 'Scania CV Aktiebolag', 'workplace': 'Scania CV AB'}"
-423,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5560923053', 'name': 'Capgemini Sverige AB', 'workplace': 'Capgemini Sverige AB Göteborg'}"
-424,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561034249', 'name': 'Telia Company AB', 'workplace': 'Telia Company AB'}"
-425,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561066050', 'name': 'Nordic Choice Commercial Services AB', 'workplace': 'Headquarter Stockholm - Strawberry'}"
-426,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561142778', 'name': 'Kollmorgen Automation AB', 'workplace': 'Kollmorgen Automation AB'}"
-427,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561212613', 'name': 'BITS DATA i Södertälje Aktiebolag', 'workplace': 'BITS DATA I SÖDERTÄLJE AKTIEBOLAG'}"
-428,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561286559', 'name': 'PostNord Group AB', 'workplace': 'PostNord Group'}"
-429,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561532176', 'name': 'Verisure Sverige AB', 'workplace': 'Verisure Innovation AB'}"
-430,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561804161', 'name': 'AKTIEBOLAGET TRAV OCH GALOPP', 'workplace': 'ATG'}"
-431,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5561982868', 'name': 'Toyota Material Handling Manufacturing Sweden AB', 'workplace': 'Toyota Material Handling Europe'}"
-432,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562106855', 'name': 'Stockholm Vatten AB', 'workplace': 'Stockholm Vatten och Avfall, HR'}"
-433,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562186790', 'name': 'Combitech AB', 'workplace': 'Combitech AB '}"
-434,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562186790', 'name': 'Combitech AB', 'workplace': 'Combitech AB'}"
-435,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562186790', 'name': 'Combitech Aktiebolag', 'workplace': 'Combitech AB'}"
-436,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562317825', 'name': 'Stena Line Scandinavia AB', 'workplace': 'Stena Line'}"
-437,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562421718', 'name': 'Randstad AB', 'workplace': 'Randstad'}"
-438,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562486323', 'name': 'SOPHIAHEMMET REHAB CENTER AKTIEBOLAG', 'workplace': 'Sophiahemmet Rehab Center AB'}"
-439,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562536143', 'name': 'Axis Communications AB', 'workplace': 'Axis Communications AB'}"
-440,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562536143', 'name': 'Axis Communications AB', 'workplace': 'Axis Communications'}"
-441,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562536143', 'name': 'Axis Communications Aktiebolag', 'workplace': 'Axis Communications AB'}"
-442,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562648310', 'name': 'Sergel Kredittjänster AB', 'workplace': 'Sergel Kredittjänster'}"
-443,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562763549', 'name': 'Inter IKEA Systems Service AB', 'workplace': 'Inter IKEA Technology Services AB'}"
-444,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5562842319', 'name': 'Sopra Steria Sweden AB', 'workplace': 'Sopra Steria'}"
-445,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563093359', 'name': 'Karo Healthcare AB', 'workplace': 'Karo Healthcare AB'}"
-446,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563137933', 'name': 'SSAB Emea AB', 'workplace': 'SSAB EMEA AB'}"
-447,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563226157', 'name': 'RaySearch Laboratories AB (publ)', 'workplace': 'RaySearch Laboratories AB (publ)'}"
-448,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563226157', 'name': 'Raysearch Laboratories AB (Publ)', 'workplace': 'RaySearch Laboratories AB (publ)'}"
-449,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563226157', 'name': 'Raysearch Laboratories AB (Publ)', 'workplace': 'Stockholm'}"
-450,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563229540', 'name': 'IKEA IT AB', 'workplace': 'IKEA IT AB'}"
-451,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563229540', 'name': 'IKEA IT Aktiebolag', 'workplace': 'IKEA IT AB'}"
-452,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563372191', 'name': 'CGI Sverige AB', 'workplace': 'CGI Göteborg'}"
-453,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563372191', 'name': 'Cgi Sverige AB', 'workplace': 'Cgi Sverige AB'}"
-454,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563419182', 'name': 'Rillion AB', 'workplace': 'Rillion AB'}"
-455,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563543726', 'name': 'Intensogruppen AB', 'workplace': 'Intenso Interim Management'}"
-456,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563803039', 'name': 'Munters Europe AB', 'workplace': 'Munters AB'}"
-457,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5563911469', 'name': 'IKEA Supply Services (Sweden) AB', 'workplace': 'IKEA Supply Services Sweden AB'}"
-458,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564207065', 'name': 'EDAG Engineering Scandinavia AB', 'workplace': 'EDAG Engineering Scandinavia AB'}"
-459,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564519345', 'name': 'Nexer AB', 'workplace': 'NEXER GROUP'}"
-460,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564601812', 'name': 'AB Svenska Spel', 'workplace': 'Svenska Spel'}"
-461,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564735057', 'name': 'Keolis Sverige AB', 'workplace': 'Keolis Sverige AB'}"
-462,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564795598', 'name': 'Chalmers Tekniska Högskola AB', 'workplace': 'Chalmers Tekniska Högskola AB'}"
-463,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5564834173', 'name': 'Össur Nordic AB', 'workplace': 'Embla Medical'}"
-464,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565074126', 'name': 'Karlskoga Energi och Miljö AB', 'workplace': 'Karlskoga Energi & Miljö'}"
-465,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565144408', 'name': 'Creditsafe i Sverige AB', 'workplace': 'Creditsafe Sverige'}"
-466,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565475489', 'name': 'Mölnlycke Health Care AB', 'workplace': 'Mölnlycke Health Care AB'}"
-467,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565521183', 'name': 'Cabonline Group AB', 'workplace': 'Cabonline Group AB'}"
-468,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565529996', 'name': 'Infinity IT Consulting AB', 'workplace': 'Infinity Human Resources Sweden AB'}"
-469,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565595450', 'name': 'ACADEMIC WORK SWEDEN AB', 'workplace': 'Academic Work Sweden AB'}"
-470,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565595450', 'name': 'Academic Work Sweden AB', 'workplace': 'Academic Work Sweden AB'}"
-471,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565606018', 'name': 'Avonova Sverige AB', 'workplace': 'Avonova Stockholm'}"
-472,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565688479', 'name': 'AcadeMedia Support AB', 'workplace': 'AcadeMedia Support'}"
-473,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565775680', 'name': 'Hogia Service AB', 'workplace': 'Hogia Public Transport Products AB'}"
-474,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565818613', 'name': 'Epical Sweden AB', 'workplace': 'Epical'}"
-475,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565844684', 'name': 'Etraveli Group AB', 'workplace': 'Etraveli Group AB'}"
-476,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565844684', 'name': 'Etraveli Group AB', 'workplace': 'GÖTEBORG'}"
-477,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5565844684', 'name': 'Etraveli Group AB', 'workplace': 'Stockholm'}"
-478,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566066048', 'name': 'Siemens Energy AB', 'workplace': 'Finspaang'}"
-479,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566066048', 'name': 'Siemens Energy AB', 'workplace': 'Siemens Energy'}"
-480,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566103429', 'name': 'Blocket AB', 'workplace': 'Blocket AB'}"
-481,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566103429', 'name': 'Vend Marketplaces AB', 'workplace': 'Vend'}"
-482,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566141155', 'name': 'Avinode AB', 'workplace': 'Avinode AB'}"
-483,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566151154', 'name': 'Devoteam G Cloud AB', 'workplace': 'G Cloud'}"
-484,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566406103', 'name': 'Hays AB', 'workplace': 'Hays AB'}"
-485,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566406103', 'name': 'Hays AB', 'workplace': 'Hays'}"
-486,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566566880', 'name': 'Google Sweden AB', 'workplace': 'Google Sweden'}"
-487,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566631254', 'name': 'Active Search & HR Consulting in Europé AB', 'workplace': 'Conapto'}"
-488,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566661012', 'name': 'Dustin Sverige AB', 'workplace': 'Dustin Sverige AB'}"
-489,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566674759', 'name': 'Paradox Interactive AB (publ)', 'workplace': 'PARADOX INTERACTIVE AB'}"
-490,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566719448', 'name': 'Advitum AB', 'workplace': 'Aderian Group - Advitum'}"
-491,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566878947', 'name': 'Cognizant Technology Solutions Sweden AB', 'workplace': 'COGNIZANT TECHNOLOGY SOLUTIONS SWEDEN AB'}"
-492,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5566878947', 'name': 'Cognizant Technology Solutions Sweden AB', 'workplace': 'Cognizant Technology Solutions Sweden AB'}"
-493,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567105480', 'name': 'Coop Sverige AB', 'workplace': 'Coop Sverige'}"
-494,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567137202', 'name': 'Barona Teknik & Installation AB', 'workplace': 'Barona Teknik & Installation AB'}"
-495,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567137202', 'name': 'Barona Teknik & Installation AB', 'workplace': 'Barona'}"
-496,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567199962', 'name': 'Quattro Bemanning & Rekrytering AB', 'workplace': 'Q Professionals AB'}"
-497,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567199962', 'name': 'Quattro Bemanning & Rekrytering AB', 'workplace': 'Q i Stockholm AB'}"
-498,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567370431', 'name': 'Klarna Bank AB', 'workplace': 'KLARNA AB'}"
-499,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567422844', 'name': 'Come On Stockholm AB', 'workplace': 'Come On Stockholm AB'}"
-500,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567475495', 'name': 'Sinch Sweden AB', 'workplace': 'Sinch Sweden AB'}"
-501,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567548655', 'name': 'Trustly Group AB', 'workplace': 'Trustly Group AB'}"
-502,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567552418', 'name': 'Fatalist Development AB', 'workplace': 'FATALIST DEVELOPMENT AB'}"
-503,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567583611', 'name': 'Ubisoft Entertainment Sweden AB', 'workplace': 'Ubisoft Entertainment Sweden AB'}"
-504,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567652762', 'name': 'Intenso Teknikrekrytering AB', 'workplace': 'Autocom'}"
-505,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567652762', 'name': 'Intenso Teknikrekrytering AB', 'workplace': 'Intenso Interim Management'}"
-506,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567738249', 'name': 'Apotek Hjärtat AB', 'workplace': 'Solna'}"
-507,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567810899', 'name': 'Epidemic Sound AB', 'workplace': 'Epidemic Sound AB'}"
-508,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567840912', 'name': 'True Software Scandinavia AB', 'workplace': 'True Software Scandinavia AB'}"
-509,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5567974885', 'name': 'Optinova Nordic AB', 'workplace': 'Optinova'}"
-510,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568013683', 'name': 'Snusbolaget Norden AB', 'workplace': 'Snusbolaget Norden AB'}"
-511,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568072820', 'name': 'Nexer Telescope AB', 'workplace': 'Nexer Telescope AB'}"
-512,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568072820', 'name': 'Nexer Telescope AB', 'workplace': 'Telescope Services AB'}"
-513,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568171242', 'name': 'Bannerflow AB', 'workplace': 'Bannerflow'}"
-514,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568287790', 'name': 'Strawberry Services AB', 'workplace': 'Headquarter Stockholm - Strawberry'}"
-515,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568305964', 'name': 'Aurobay Sweden AB', 'workplace': 'Aurobay Sweden AB'}"
-516,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568333503', 'name': 'Amazon Data Services Sweden AB', 'workplace': 'Amazon'}"
-517,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568396591', 'name': 'Pinnacle Sweden AB', 'workplace': 'Pinnacle Sweden AB'}"
-518,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568441124', 'name': 'Modernera AB', 'workplace': 'MODERNERA AB'}"
-519,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568551104', 'name': 'Experis AB', 'workplace': 'Boliden AB '}"
-520,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568551104', 'name': 'Experis AB', 'workplace': 'Cibes Lift Group'}"
-521,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568551104', 'name': 'Experis AB', 'workplace': 'Experis'}"
-522,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568551104', 'name': 'Experis AB', 'workplace': 'PostNord Strålfors AB'}"
-523,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568551104', 'name': 'Experis AB', 'workplace': 'Västtrafik AB'}"
-524,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568622764', 'name': 'Qcg Sweden AB', 'workplace': 'Qcg Sweden AB'}"
-525,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568697550', 'name': 'Norla AB', 'workplace': 'Norla AB'}"
-526,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5568925506', 'name': 'Mentimeter AB (publ)', 'workplace': 'Mentimeter AB (publ)'}"
-527,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569113458', 'name': 'Northab AB', 'workplace': 'Northab'}"
-528,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569134785', 'name': 'Skarp Systems AB', 'workplace': 'Skarp Systems AB'}"
-529,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569241671', 'name': 'Pelago Bioscience AB', 'workplace': 'Pelago Bioscience AB'}"
-530,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569267650', 'name': 'Silverspin AB', 'workplace': 'Silverspin AB'}"
-531,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569396129', 'name': 'Formulate AB', 'workplace': 'Formulate AB'}"
-532,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569396459', 'name': 'Gears of Leo AB', 'workplace': 'Gears Of Leo AB'}"
-533,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569415028', 'name': 'Berlin Information Technology AB', 'workplace': 'Berlin Information Technology AB'}"
-534,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569415028', 'name': 'Berlin Information Technology AB', 'workplace': 'Helsingborg'}"
-535,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569456659', 'name': 'Quest Consulting Sverige AB', 'workplace': 'Quest Consulting '}"
-536,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569456659', 'name': 'Quest Consulting Sverige AB', 'workplace': 'Quest Consulting AB'}"
-537,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569456659', 'name': 'Quest Consulting Sverige AB', 'workplace': 'Quest Consulting Sverige AB'}"
-538,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569456659', 'name': 'Quest Consulting Sverige AB', 'workplace': 'Quest Consulting'}"
-539,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569584401', 'name': 'Castra Group AB', 'workplace': 'Castra'}"
-540,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569592404', 'name': 'Workwide AB', 'workplace': 'Workwide AB'}"
-541,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569748378', 'name': 'Sambla Group AB', 'workplace': 'Sambla Group '}"
-542,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569754962', 'name': 'Nexer Tech Talent AB', 'workplace': 'NEXER TECH TALENT'}"
-543,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569855520', 'name': 'Blue Eye AB', 'workplace': 'Blue Eye AB'}"
-544,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569868101', 'name': 'NXT Interim AB', 'workplace': 'NXT Interim Stockholm AB'}"
-545,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5569971871', 'name': 'Edge of Talent AB', 'workplace': 'Edge of Talent'}"
-546,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590023213', 'name': 'Incluso AB', 'workplace': 'Incluso Lund'}"
-547,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590023213', 'name': 'Incluso AB', 'workplace': 'Incluso Stockholm'}"
-548,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590023213', 'name': 'Incluso AB', 'workplace': 'Incluso'}"
-549,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590024880', 'name': 'Netonyx AB', 'workplace': 'Remote from EU'}"
-550,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590055280', 'name': 'Redeploy AB', 'workplace': 'Redeploy'}"
-551,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590389952', 'name': 'Logikfabriken AB', 'workplace': 'Logikfabriken AB'}"
-552,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590422035', 'name': 'GlobalLogic Sweden AB', 'workplace': 'GlobalLogic Sweden AB'}"
-553,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590552591', 'name': 'Addovation Sweden AB', 'workplace': 'Addovation'}"
-554,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590649207', 'name': 'Kraftsam Rekrytering & Bemanning AB', 'workplace': 'Bricobomba'}"
-555,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590692249', 'name': 'Danda AB', 'workplace': 'Danda'}"
-556,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590808290', 'name': 'Svenska Mässan Gothia Towers AB', 'workplace': 'Svenska Mässan Gothia Towers'}"
-557,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5590871355', 'name': 'Sesol AB', 'workplace': 'Sesol'}"
-558,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591260046', 'name': 'Framgång Borås AB', 'workplace': 'FRAM (Framgång Borås AB)'}"
-559,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591302780', 'name': 'Soros Consulting AB', 'workplace': 'Soros Consulting AB'}"
-560,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591303689', 'name': 'Applied Technology STHLM AB', 'workplace': '</salt>'}"
-561,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Claesson & Partners '}"
-562,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Göteborg'}"
-563,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Stockholm'}"
-564,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Syd AB'}"
-565,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Väst AB '}"
-566,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Öst AB'}"
-567,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday Öst'}"
-568,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday öst AB'}"
-569,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591411326', 'name': 'Friday Väst AB', 'workplace': 'Friday'}"
-570,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591519458', 'name': 'Happy Group AB', 'workplace': 'Happy Group AB'}"
-571,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591697650', 'name': 'VX Service Delivery AB', 'workplace': 'VX Service Delivery AB'}"
-572,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591723019', 'name': 'Embark Studios AB', 'workplace': 'Embark Studios'}"
-573,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591734693', 'name': 'VetFamily Holding AB', 'workplace': 'VetFamily Office'}"
-574,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591754279', 'name': 'Avaron AB', 'workplace': 'Avaron AB'}"
-575,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591754279', 'name': 'Avaron AB', 'workplace': 'JP IT-Konsult i Stockholm AB'}"
-576,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591754279', 'name': 'JP IT-Konsult i Stockholm AB', 'workplace': 'JP IT-Konsult i Stockholm AB'}"
-577,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591932032', 'name': 'AB CLEANEO', 'workplace': 'CLEANEO, AB'}"
-578,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591936108', 'name': 'TechStack Global AB', 'workplace': 'TechStack Global AB'}"
-579,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591975668', 'name': 'ITOpTmize Information Technology Services Sverig', 'workplace': 'ITOpTmize Information Technology Services Sverig'}"
-580,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591980767', 'name': 'Think. Done. AB', 'workplace': 'Think Done AB'}"
-581,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591980767', 'name': 'Think. Done. AB', 'workplace': 'Think. Done. AB'}"
-582,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Gothenburg, Sweden'}"
-583,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Gothenburg,Sweden'}"
-584,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Kista'}"
-585,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Lund,Sweden'}"
-586,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Malmö, Sweden '}"
-587,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Malmö, Sweden'}"
-588,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Semicon Service Nordic AB'}"
-589,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Solna, Sweden'}"
-590,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Stockholm '}"
-591,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Stockholm, SE (on-site)'}"
-592,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5591986913', 'name': 'Semicon Service Nordic AB', 'workplace': 'Stockholm, Sweden'}"
-593,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5592107204', 'name': 'Mpya Sci & Tech AB', 'workplace': 'Mpya Sci & Tech'}"
-594,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5592407505', 'name': 'KGE (Sweden) AB', 'workplace': 'Ersbo'}"
-595,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5592637580', 'name': 'TIKK TAKK TIME SWEDEN AB', 'workplace': 'Stockholm'}"
-596,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5592870405', 'name': 'Professionals Nord Linköping AB', 'workplace': 'Professionals Nord Linköping'}"
-597,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593054918', 'name': 'Stegra Boden AB', 'workplace': 'H2GS Boden AB'}"
-598,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593054918', 'name': 'Stegra Boden AB', 'workplace': 'Stegra Boden AB'}"
-599,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593063604', 'name': 'Effektify AB', 'workplace': 'Effektify AB'}"
-600,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593107765', 'name': 'Maxitech AB', 'workplace': 'Maxitech'}"
-601,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593138133', 'name': '21Activa Bemanning & Rekrytering AB', 'workplace': '21Activa Entreprenad AB'}"
-602,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593220733', 'name': 'Rasulson Consulting AB', 'workplace': 'Rasulson Consulting AB'}"
-603,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593345233', 'name': 'Guidance Forward AB', 'workplace': 'Distans'}"
-604,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593558579', 'name': 'linkstate AB', 'workplace': 'linkstate AB'}"
-605,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593594830', 'name': 'NDP IT AB', 'workplace': 'NDP IT'}"
-606,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593595258', 'name': 'Agile Resources AB', 'workplace': 'Agile Resources AB'}"
-607,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593764730', 'name': 'TO Be Done AB', 'workplace': 'TO Be Done AB'}"
-608,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593814881', 'name': 'Tekkli AB', 'workplace': 'Tekkli AB'}"
-609,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593836835', 'name': 'Kantar Media Sweden AB', 'workplace': 'Kantar Media Sweden AB'}"
-610,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593949927', 'name': 'Nexer Engineering AB', 'workplace': 'Nexer Mobility AB'}"
-611,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593950156', 'name': 'DFRNT AB', 'workplace': 'DFRNT AB'}"
-612,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5593954877', 'name': 'EHS Experterna AB', 'workplace': 'EHS Experterna AB'}"
-613,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594077090', 'name': 'Native Teams AB', 'workplace': 'Remote'}"
-614,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594157934', 'name': 'KUBO International AB', 'workplace': 'KUBO International AB'}"
-615,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594173600', 'name': 'I-Ray IT Solutions AB', 'workplace': 'I-Ray IT Solutions AB'}"
-616,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594173600', 'name': 'I-Ray IT Solutions AB', 'workplace': 'I-ray IT solutions AB'}"
-617,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594218157', 'name': 'Valora bemanning AB', 'workplace': 'Velora bemanning'}"
-618,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594323817', 'name': 'bytespoke AB', 'workplace': 'Bytespoke AB - Nordic Forum'}"
-619,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594397043', 'name': 'markley Konsult AB', 'workplace': 'Södertälje'}"
-620,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594423559', 'name': 'Deer Data AB', 'workplace': 'Deer Data AB'}"
-621,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594460932', 'name': 'Nefarian AB', 'workplace': 'Nefarian AB'}"
-622,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594502881', 'name': 'TechServices IT Modica AB', 'workplace': 'Stockholm'}"
-623,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594502881', 'name': 'TechServices IT Modica AB', 'workplace': 'TechServices IT AB'}"
-624,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594504010', 'name': 'VHR SOLUTIONS AB', 'workplace': 'VHR SOLUTIONS AB'}"
-625,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594595489', 'name': 'Green Urbansights AB', 'workplace': 'Green Urbansights AB'}"
-626,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594680976', 'name': 'DataCentric IT AB', 'workplace': 'DataCentric IT AB'}"
-627,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5594774100', 'name': 'Progressiv Solutions AB', 'workplace': 'Progressiv Solutions AB'}"
-628,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595053421', 'name': 'Forn AB', 'workplace': 'Forn AB'}"
-629,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595061739', 'name': 'Lovable Labs Sweden AB', 'workplace': 'Lovable Labs Sweden AB'}"
-630,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595223099', 'name': 'Hirely AB', 'workplace': 'Jobylon'}"
-631,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595244483', 'name': 'KraviAnalytics AB', 'workplace': 'KraviAnalytics AB'}"
-632,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595401885', 'name': 'Lyten Labs AB', 'workplace': 'Lyten Labs AB'}"
-633,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595714741', 'name': 'Nordicrule AB', 'workplace': 'Nordicrule'}"
-634,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595766105', 'name': 'Bumbli Group AB', 'workplace': 'Konfidentiellt'}"
-635,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '5595997122', 'name': 'Black Sheep Recruitment AB', 'workplace': 'Black Sheep Recruitment'}"
-636,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': '9020017720', 'name': 'Scandinavian Airlines System Denmark -Norway-Swe', 'workplace': 'Scandinavian Airlines System SAS'}"
-637,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': None, 'name': 'CERN', 'workplace': 'CERN'}"
-638,"{'phone_number': None, 'email': None, 'url': None, 'organization_number': None, 'name': 'DKR', 'workplace': 'DKR'}"
+1,0to9 AB (publ)
+2,21Activa Bemanning & Rekrytering AB
+3,2MNordic IT Consulting AB
+4,2Mnordic IT Consulting AB
+5,A Hub AB
+6,A-Search AB
+7,A-Talent Tech Management Sweden AB
+8,AB CLEANEO
+9,AB Electrolux
+10,AB Svenska Spel
+11,AB Tetra Pak
+12,ACADEMIC WORK SWEDEN AB
+13,ACCIGO AKTIEBOLAG
+14,AFRY AB
+15,AKTIEBOLAGET TRAV OCH GALOPP
+16,ARBETSMILJÖVERKET
+17,ASSA ABLOY AB
+18,ASTEK SWEDEN AB
+19,AcadeMedia Support AB
+20,Academic Work Sweden AB
+21,Acast AB (publ)
+22,Active Search & HR Consulting in Europé AB
+23,Active Search & Hr Consulting In Europé AB
+24,Adage AB
+25,Addovation Sweden AB
+26,Adecco Sweden AB
+27,Advitum AB
+28,Agile Resources AB
+29,Ahlsell Sverige AB
+30,Aira Group AB
+31,Akkodis Sweden AB
+32,Aktiebolaget Electrolux
+33,Aktiebolaget Trav och Galopp
+34,Alfa Laval Technologies AB
+35,Aliby Consulting AB
+36,Aller Media AB
+37,Alstom Transport AB
+38,Amazon Data Services Sweden AB
+39,Ants Akademiskt Nätverk av Tekniska Studenter AB
+40,Apotea Sverige AB
+41,Apotek Hjärtat AB
+42,Applied Technology STHLM AB
+43,Appostrophe AB
+44,Armabe Consulting AB
+45,Arrowhead Game Studios AB
+46,Arthro Therapeutics AB
+47,Asciendo Data Science Consulting AB
+48,Asta Agency AB
+49,Aura Cloud AB
+50,Aurenav Sweden Filial av Aurenav Llc USA
+51,Aurobay Sweden AB
+52,Avaron AB
+53,Avinode AB
+54,Avonova Sverige AB
+55,Axis Communications AB
+56,Axis Communications Aktiebolag
+57,BITS DATA i Södertälje Aktiebolag
+58,Bambuser AB
+59,Bannerflow AB
+60,Barona Teknik & Installation AB
+61,Berlin Information Technology AB
+62,Bimobject AB
+63,Black Sheep Recruitment AB
+64,Blocket AB
+65,Blue Eye AB
+66,Boliden Mineral AB
+67,Bravura Sverige AB
+68,Brite AB
+69,Brixo AB
+70,Broccoli Engineering AB
+71,Bumbli Group AB
+72,Bygghemma Sverige AB
+73,Byt Solutions AB
+74,CDON AB
+75,CERN
+76,CGI Sverige AB
+77,Cabeza Rekrytering och Konsulting AB
+78,Cabonline Group AB
+79,Capgemini Sverige AB
+80,Castra Group AB
+81,Celsus Engineering AB
+82,Centio Consulting Group AB
+83,Cgi Sverige AB
+84,Chalmers Tekniska Högskola AB
+85,Chas Visual Management AB
+86,Chas visual management AB
+87,Checkwatt AB
+88,Cleverex Bemanning AB
+89,Codento AB
+90,Cognizant Technology Solutions Sweden AB
+91,Columbus Sweden AB
+92,Combine Control Systems AB
+93,Combitech AB
+94,Combitech Aktiebolag
+95,Come On Stockholm AB
+96,Comparico AB
+97,Coody AB
+98,Coop Sverige AB
+99,Coor Service Management AB
+100,CoreChange Tech AB
+101,Creditsafe i Sverige AB
+102,Cubane Solutions AB
+103,Cuelebre AB
+104,Cyber Instincts AB
+105,Cyberway AB
+106,DFRNT AB
+107,DKR
+108,Danda AB
+109,DataCentric IT AB
+110,Deer Data AB
+111,Deploja AB
+112,Devoteam G Cloud AB
+113,Devotum AB
+114,Digitalenta AB
+115,Doktorse Nordic AB
+116,Dometic Holding AB
+117,Double AB
+118,Dustin Sverige AB
+119,Dynava AB
+120,E.ON Sverige Aktiebolag
+121,E.On Sverige AB
+122,EDAG Engineering Scandinavia AB
+123,EHS Experterna AB
+124,EISS Rekrytering & Search AB
+125,ERICSSON AB
+126,ESS Hotel Group AB
+127,Early Bird AB
+128,Ecareer AB
+129,Eccera Professionals AB
+130,Eccoci AB
+131,EdZa AB
+132,Edge of Talent AB
+133,Eeze Consulting AB
+134,Effektify AB
+135,Embark Studios AB
+136,Embedded Skills United AB
+137,Envoke Talent AB
+138,Epical Sweden AB
+139,Epidemic Sound AB
+140,Epiroc Rock Drills Aktiebolag
+141,Equinix (Sweden) AB
+142,Ericsson AB
+143,Ernst & Young AB
+144,Etraveli Group AB
+145,Exeger Operations AB
+146,Experis AB
+147,Explipro Group AB
+148,FINANSINSPEKTIONEN
+149,Fagerhults Belysning AB
+150,Fatalist Development AB
+151,Finansinspektionen
+152,Flower Infrastructure Technologies AB
+153,Forefront Amplify AB
+154,Formulate AB
+155,Forn AB
+156,Fortnox AB
+157,Framgång Borås AB
+158,Framtiden i Sverige AB
+159,Friday Väst AB
+160,Futuria People AB
+161,FÖRSÄKRINGSKASSAN
+162,Försvarets Radioanstalt
+163,Försäkringskassan
+164,Gears of Leo AB
+165,Gemkom Engineering and Machinery Filial
+166,Gigstep AB
+167,GlobalLogic Sweden AB
+168,Google Sweden AB
+169,Green Urbansights AB
+170,Guidance Forward AB
+171,H & M Hennes & Mauritz GBC AB
+172,H & M Hennes & Mauritz Gbc AB
+173,Halmstads kommun
+174,Happy Group AB
+175,Hays AB
+176,Hedin IT AB
+177,Hirely AB
+178,Hitachi Energy Sweden AB
+179,Hive Streaming AB
+180,Hogia Service AB
+181,Holmen Aktiebolag
+182,Husqvarna AB
+183,Hykmann Global Business Solutions AB
+184,I-Ray IT Solutions AB
+185,IBM Client Innovation Center Sweden AB
+186,ICA Banken AB
+187,ICA SVERIGE AB
+188,IKEA IT AB
+189,IKEA IT Aktiebolag
+190,IKEA Supply Services (Sweden) AB
+191,IKEA of Sweden AB
+192,IT-bemanning Sverige AB
+193,ITOpTmize Information Technology Services Sverig
+194,Ictech Göteborg AB
+195,If Skadeförsäkring AB (publ)
+196,Implema AB
+197,Imployy AB
+198,Incluso AB
+199,Infinity IT Consulting AB
+200,Innovative Heads AB
+201,Inspektionen För Vård och Omsorg
+202,Instabee Group AB
+203,Integro Consulting AB
+204,Intenso Teknikrekrytering AB
+205,Intensogruppen AB
+206,Inter IKEA Systems Service AB
+207,Itera Sverige AB
+208,Ivisys Sweden AB
+209,JP IT-Konsult i Stockholm AB
+210,Job Solution Sweden Consulting AB
+211,Justera Group AB
+212,Järfälla kommun
+213,KGE (Sweden) AB
+214,KUBO International AB
+215,KUNGLIGA TEKNISKA HÖGSKOLAN
+216,KadAgency Global AB
+217,Kaisa Technologies AB
+218,Kambi Sweden AB
+219,Kantar Media Sweden AB
+220,Karlskoga Energi och Miljö AB
+221,Karo Healthcare AB
+222,Karriärguiden Group Sweden AB
+223,Keolis Sverige AB
+224,Kivra AB
+225,Klarna Bank AB
+226,Knightec Group Software and Cloud AB
+227,Knowit AB (Publ)
+228,Knowit Aktiebolag (publ)
+229,Kollmorgen Automation AB
+230,Kraftsam Rekrytering & Bemanning AB
+231,KraviAnalytics AB
+232,Kungliga Tekniska Högskolan
+233,Level Recruitment AB
+234,Liminity AB
+235,"Livförsäkringsbolaget Skandia, Ömsesidigt"
+236,Logikfabriken AB
+237,Lovable Labs Sweden AB
+238,Lunds kommun
+239,Luossavaara-Kiirunavaara AB
+240,Luossavaara-Kiirunavaara Aktiebolag
+241,Lysio Research AB
+242,Lyten Labs AB
+243,Länsförsäkringar Stockholm
+244,MALMÖ KOMMUN
+245,MRC Bemanning AB
+246,Marginalen Bank Bankaktiebolag
+247,Matsmart in Scandinavia AB
+248,Maxitech AB
+249,Mentimeter AB (publ)
+250,Miljonbemanning AB
+251,Modernera AB
+252,Mpya Sci & Tech AB
+253,MultiMind Bemanning AB
+254,MultiMind Holding AB
+255,Multiply Teknik & IT AB
+256,Munters Europe AB
+257,Mynt AB
+258,Mölnlycke Health Care AB
+259,NDP IT AB
+260,NOBA Bank Group AB (publ)
+261,"NORDEA BANK ABP, FILIAL I SVERIGE"
+262,NXT Interim AB
+263,NXT Interim Malmö AB
+264,NXT Interim Stockholm AB
+265,Native Teams AB
+266,NearYou Sverige AB
+267,Nefarian AB
+268,Netonyx AB
+269,New Professional Minds AB
+270,New Terms AB
+271,Newsec Property Asset Management Sweden AB
+272,Nexer AB
+273,Nexer Engineering AB
+274,Nexer Recruit AB
+275,Nexer Tech Talent AB
+276,Nexer Telescope AB
+277,Nextory AB
+278,"Nordea Bank Abp, Filial i Sverige"
+279,Nordic Choice Commercial Services AB
+280,Nordic Investin Group Aktiebolag
+281,Nordicrule AB
+282,Nordnet Bank AB
+283,Norion Bank AB
+284,Norla AB
+285,Norrköpings kommun
+286,Northab AB
+287,Northmill Bank AB
+288,Oatly AB
+289,Oddwork Sweden AB
+290,Optinova Nordic AB
+291,Paradox Interactive AB (publ)
+292,Parks & Resorts Scandinavia AB
+293,Pelago Bioscience AB
+294,Pensionsmyndigheten
+295,Perido AB
+296,Phantoms Tech AB
+297,Pinnacle Sweden AB
+298,Po Söderberg & Partner AB
+299,Polar Light Technologies AB
+300,Polismyndigheten
+301,Poolia AB
+302,PostNord Group AB
+303,Preem AB
+304,Procruitment AB
+305,Professional Galaxy AB
+306,Professionals Nord Linköping AB
+307,Progressiv Solutions AB
+308,Pågen AB
+309,QLSE by Qgroup AB
+310,Qcg Sweden AB
+311,Qinshift AB
+312,Qliro AB
+313,Qred Bank AB
+314,Quattro Bemanning & Rekrytering AB
+315,Quest Consulting Sverige AB
+316,Quinyx AB
+317,REGION DALARNA
+318,REGION NORRBOTTEN
+319,REGION SKÅNE
+320,REGION STOCKHOLM
+321,REGION UPPSALA
+322,RISE Research Institutes of Sweden AB
+323,Randstad AB
+324,Rasulson Consulting AB
+325,RaySearch Laboratories AB (publ)
+326,Raysearch Laboratories AB (Publ)
+327,RebTel Networks AB
+328,Recruit Partner Nordic AB
+329,Redeploy AB
+330,Resurs Bank AB
+331,Resurs Bank Aktiebolag
+332,Rillion AB
+333,SAAB AB
+334,SAAB Aktiebolag
+335,SAVR AB
+336,SCANIA CV AKTIEBOLAG
+337,SJ AB
+338,SJR in Sweden AB
+339,SOPHIAHEMMET REHAB CENTER AKTIEBOLAG
+340,SSAB Emea AB
+341,SVERIGES RIKSBANK
+342,SYNTRONIC AKTIEBOLAG
+343,Sambla Group AB
+344,Scandinavian Airlines System Denmark -Norway-Swe
+345,Scania CV AB
+346,Scania CV Aktiebolag
+347,Schibsted Media Products & Technology AB
+348,Schibsted News Media AB
+349,Schibsted Sverige AB
+350,Securitas Intelligent Services AB
+351,Selectus Bemanning AB
+352,Semicon Service Nordic AB
+353,Sergel Kredittjänster AB
+354,Sesol AB
+355,Siemens Energy AB
+356,Sigma Embedded Engineering Future AB
+357,Sigma Technology Experience AB
+358,Silverspin AB
+359,Sinch Sweden AB
+360,Skandinaviska Enskilda Banken AB
+361,Skanska Sverige AB
+362,Skarp Systems AB
+363,Skatteverket
+364,Skellefteå kommun
+365,Skill Kompetenspartner AB
+366,SkillHuset Sweden AB
+367,Snusbolaget Norden AB
+368,Socialstyrelsen
+369,Softhouse Nordic AB
+370,Sogeti Sverige AB
+371,Sopra Steria Sweden AB
+372,Soros Consulting AB
+373,Soundtrack Technologies Sweden AB
+374,Statens Skolverk
+375,Stegra Boden AB
+376,Stena Line Scandinavia AB
+377,Stockholm Vatten AB
+378,Stockholms kommun
+379,Strawberry Services AB
+380,Svenska Kraftnät
+381,Svenska Mässan Gothia Towers AB
+382,Sveriges Riksbank
+383,Sway Sourcing Sweden AB
+384,Sway Sourcing Sweden Aktiebolag
+385,SwedQ AB
+386,Swedbank AB
+387,Synteda AB
+388,Säkerhetspolisen
+389,Södra Skogsägarna ekonomisk fören
+390,TIKK TAKK TIME SWEDEN AB
+391,TNG Group AB
+392,TO Be Done AB
+393,TULLVERKET
+394,Talangbron Sverige AB
+395,Tech Talents Consulting i Sverige AB
+396,TechSeed AB
+397,TechServices IT Modica AB
+398,TechStack Global AB
+399,Technogarden AB
+400,Techrytera AB
+401,Techster Solutions AB
+402,Tekkli AB
+403,Telavox AB
+404,Tele2 Sverige AB
+405,Telenor Sverige AB
+406,Telia Company AB
+407,Tendium AB
+408,Think. Done. AB
+409,Tng Group AB
+410,Together Tech AB
+411,Toyota Material Handling Manufacturing Sweden AB
+412,True Software Scandinavia AB
+413,Trustly Group AB
+414,Trygg-Hansa Försäkring filial
+415,UTBETALNINGSMYNDIGHETEN
+416,Ubisoft Entertainment Sweden AB
+417,Uddeholms AB
+418,VHR SOLUTIONS AB
+419,VIPAS AB
+420,VITROLIFE SWEDEN AKTIEBOLAG
+421,VNTRS Consulting AB
+422,VOLVO BUSINESS SERVICES AKTIEBOLAG
+423,VX Service Delivery AB
+424,Valley Recruitment AB
+425,Valora bemanning AB
+426,Vattenfall AB
+427,Vend Marketplaces AB
+428,Verisure Sverige AB
+429,Veritaz AB
+430,VetFamily Holding AB
+431,Viaplay Group Sweden AB
+432,Vinnergi AB
+433,Visma Spiris AB
+434,Voi Technology AB
+435,Volvo Business Services AB
+436,Volvo Personvagnar AB
+437,Volvo Personvagnar Aktiebolag
+438,Voyado AB
+439,WeQube AB
+440,Wise IT AB
+441,Wolt Development Sverige AB
+442,Workwide AB
+443,Wrknest AB
+444,Wsp Sverige AB
+445,XXL Sport & Vildmark AB
+446,Xxl Sport & Vildmark AB
+447,Zetterholm & Partners AB
+448,bytespoke AB
+449,cilbuper IT AB
+450,itm8 Sverige AB
+451,linkstate AB
+452,markley Konsult AB
+453,Össur Nordic AB
