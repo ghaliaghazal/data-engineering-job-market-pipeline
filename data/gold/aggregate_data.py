@@ -9,3 +9,40 @@ df = pd.read_csv(
 # Kontrollera datan
 print("Number of job ads:", len(df))
 print(df.head())
+
+# Undersök kompetenserna i jobbannonserna
+print(df["must_have"].head(10))
+
+
+# Skapa dimensionstabell för datum
+dates = pd.concat([
+    df["publication_date"],
+    df["application_deadline"]
+]).dropna().dt.normalize()
+
+# Skapa alla datum mellan första och sista datumet
+date_range = pd.date_range(
+    start=dates.min(),
+    end=dates.max(),
+    freq="D"
+)
+
+dim_date = pd.DataFrame({"date": date_range})
+
+# Skapa datum-ID och datumuppgifter
+dim_date["date_id"] = dim_date["date"].dt.strftime("%Y%m%d").astype(int)
+dim_date["year"] = dim_date["date"].dt.year
+dim_date["month"] = dim_date["date"].dt.month
+dim_date["quarter"] = dim_date["date"].dt.quarter
+dim_date["day"] = dim_date["date"].dt.day
+
+# Välj kolumnordning
+dim_date = dim_date[
+    ["date_id", "date", "year", "month", "quarter", "day"]
+]
+
+# Spara dimensionstabellen
+dim_date.to_csv("data/gold/dim_date.csv", index=False)
+
+print("Date dimension created:", len(dim_date))
+print(dim_date.head())
