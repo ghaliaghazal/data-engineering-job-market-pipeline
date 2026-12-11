@@ -46,3 +46,24 @@ dim_date.to_csv("data/gold/dim_date.csv", index=False)
 
 print("Date dimension created:", len(dim_date))
 print(dim_date.head())
+
+
+# Skapa dimensionstabell för arbetsgivare
+dim_employer = df[["employer"]].drop_duplicates().copy()
+
+# Sortera arbetsgivare
+dim_employer = dim_employer.sort_values("employer")
+
+# Skapa arbetsgivar-ID
+dim_employer["employer_id"] = range(1, len(dim_employer) + 1)
+
+# Välj kolumnordning
+dim_employer = dim_employer[
+    ["employer_id", "employer"]
+]
+
+# Spara dimensionstabellen
+dim_employer.to_csv("data/gold/dim_employer.csv", index=False)
+
+print("Employer dimension created:", len(dim_employer))
+print(dim_employer.head())
