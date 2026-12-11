@@ -1,6 +1,6 @@
 employment_type_id,employment_type
-1,"{'concept_id': '1paU_aCR_nGn', 'label': 'Behovsanställning', 'legacy_ams_taxonomy_id': '4'}"
-2,"{'concept_id': '9Wuo_2Yb_36E', 'label': 'Arbete utomlands', 'legacy_ams_taxonomy_id': '3'}"
-3,"{'concept_id': 'PFZr_Syz_cUq', 'label': 'Vanlig anställning', 'legacy_ams_taxonomy_id': '1'}"
-4,"{'concept_id': 'kpPX_CNN_gDU', 'label': 'Tillsvidareanställning (inkl. eventuell provanställning)', 'legacy_ams_taxonomy_id': None}"
-5,"{'concept_id': 'sTu5_NBQ_udq', 'label': 'Tidsbegränsad anställning', 'legacy_ams_taxonomy_id': None}"
+1,Arbete utomlands
+2,Behovsanställning
+3,Tidsbegränsad anställning
+4,Tillsvidareanställning (inkl. eventuell provanställning)
+5,Vanlig anställning

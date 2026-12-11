@@ -4,9 +4,8 @@ import ast
 # Läs data från Silver
 df = pd.read_csv(
     "data/silver/clean_job_ads.csv",
-    parse_dates=["publication_date", "application_deadline"]
-)
-print(df["employer"].iloc[0])
+    parse_dates=["publication_date", "application_deadline"])
+print(df["employment_type"].iloc[0])
 
 # Kontrollera datan
 print("Number of job ads:", len(df))
@@ -14,7 +13,6 @@ print(df.head())
 
 # Undersök kompetenserna i jobbannonserna
 print(df["must_have"].head(10))
-
 
 # Skapa dimensionstabell för datum
 dates = pd.concat([
@@ -26,8 +24,7 @@ dates = pd.concat([
 date_range = pd.date_range(
     start=dates.min(),
     end=dates.max(),
-    freq="D"
-)
+    freq="D")
 
 dim_date = pd.DataFrame({"date": date_range})
 
@@ -40,8 +37,7 @@ dim_date["day"] = dim_date["date"].dt.day
 
 # Välj kolumnordning
 dim_date = dim_date[
-    ["date_id", "date", "year", "month", "quarter", "day"]
-]
+    ["date_id", "date", "year", "month", "quarter", "day"]]
 
 # Spara dimensionstabellen
 dim_date.to_csv("data/gold/dim_date.csv", index=False)
@@ -55,8 +51,7 @@ dim_employer = df[["employer"]].copy()
 
 # Konvertera text till dictionary och hämta företagsnamnet
 dim_employer["employer"] = dim_employer["employer"].apply(
-    lambda x: ast.literal_eval(x)["name"]
-)
+    lambda x: ast.literal_eval(x)["name"])
 
 dim_employer = dim_employer.drop_duplicates()
 
@@ -67,8 +62,7 @@ dim_employer = dim_employer.sort_values("employer")
 dim_employer["employer_id"] = range(1, len(dim_employer) + 1)
 
 dim_employer = dim_employer[
-    ["employer_id", "employer"]
-]
+    ["employer_id", "employer"]]
 
 dim_employer.to_csv("data/gold/dim_employer.csv", index=False)
 
@@ -76,10 +70,18 @@ print("Employer dimension created:", len(dim_employer))
 print(dim_employer.head())
 
 # Skapa dimensionstabell för anställningsform
-dim_employment_type = df[["employment_type"]].drop_duplicates().copy()
+dim_employment_type = df[["employment_type"]].copy()
 
+# Hämta namnet på anställningsformen
+dim_employment_type["employment_type"] = dim_employment_type["employment_type"].apply(
+    lambda x: ast.literal_eval(x)["label"])
+
+dim_employment_type = dim_employment_type.drop_duplicates()
+
+# Sortera anställningsformer
 dim_employment_type = dim_employment_type.sort_values("employment_type")
 
+# Skapa ID för anställningsform
 dim_employment_type["employment_type_id"] = range(
     1, len(dim_employment_type) + 1)
 
@@ -98,29 +100,26 @@ fact_job_ads = df.copy()
 
 # Hämta företagsnamnet i faktatabellen
 fact_job_ads["employer"] = fact_job_ads["employer"].apply(
-    lambda x: ast.literal_eval(x)["name"]
-)
+    lambda x: ast.literal_eval(x)["name"])
 
 # Lägg till datum-ID från dim_date
 fact_job_ads["date_id"] = (
     fact_job_ads["publication_date"]
     .dt.strftime("%Y%m%d")
-    .astype(int)
-)
+    .astype(int))
 
 # Lägg till arbetsgivar-ID från dim_employer
 fact_job_ads = fact_job_ads.merge(
     dim_employer,
     on="employer",
-    how="left"
-)
+    how="left")
 
 # Lägg till anställningsforms-ID från dim_employment_type
 fact_job_ads = fact_job_ads.merge(
     dim_employment_type,
     on="employment_type",
-    how="left"
-)
+    how="left")
+
 # Kontrollera ID i faktatabellen
 print(fact_job_ads[["employer_id", "employment_type_id"]].head())
 
