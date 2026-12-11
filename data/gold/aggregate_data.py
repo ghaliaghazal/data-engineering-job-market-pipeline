@@ -57,12 +57,10 @@ dim_employer = dim_employer.sort_values("employer")
 # Skapa arbetsgivar-ID
 dim_employer["employer_id"] = range(1, len(dim_employer) + 1)
 
-# Välj kolumnordning
 dim_employer = dim_employer[
     ["employer_id", "employer"]
 ]
 
-# Spara dimensionstabellen
 dim_employer.to_csv("data/gold/dim_employer.csv", index=False)
 
 print("Employer dimension created:", len(dim_employer))
@@ -85,3 +83,50 @@ dim_employment_type.to_csv(
 
 print("Employment type dimension created:", len(dim_employment_type))
 print(dim_employment_type.head())
+
+
+# Skapa faktatabell för jobbannonser
+fact_job_ads = df.copy()
+
+# Lägg till datum-ID från dim_date
+fact_job_ads["date_id"] = (
+    fact_job_ads["publication_date"]
+    .dt.strftime("%Y%m%d")
+    .astype(int)
+)
+
+# Lägg till arbetsgivar-ID från dim_employer
+fact_job_ads = fact_job_ads.merge(
+    dim_employer,
+    on="employer",
+    how="left"
+)
+
+# Lägg till anställningsforms-ID från dim_employment_type
+fact_job_ads = fact_job_ads.merge(
+    dim_employment_type,
+    on="employment_type",
+    how="left"
+)
+
+fact_job_ads = fact_job_ads[
+    [
+        "id",
+        "date_id",
+        "employer_id",
+        "employment_type_id",
+        "headline",
+        "description",
+        "occupation",
+        "must_have",
+        "nice_to_have",
+        "publication_date",
+        "application_deadline",
+        "working_hours_type"
+    ]
+]
+
+fact_job_ads.to_csv("data/gold/fact_job_ads.csv", index=False)
+
+print("Fact table created:", len(fact_job_ads))
+print(fact_job_ads.head())
