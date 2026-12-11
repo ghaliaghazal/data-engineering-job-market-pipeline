@@ -102,6 +102,10 @@ fact_job_ads = df.copy()
 fact_job_ads["employer"] = fact_job_ads["employer"].apply(
     lambda x: ast.literal_eval(x)["name"])
 
+# Hämta namnet på anställningsformen i faktatabellen
+fact_job_ads["employment_type"] = fact_job_ads["employment_type"].apply(
+    lambda x: ast.literal_eval(x)["label"])
+
 # Lägg till datum-ID från dim_date
 fact_job_ads["date_id"] = (
     fact_job_ads["publication_date"]
