@@ -67,3 +67,21 @@ dim_employer.to_csv("data/gold/dim_employer.csv", index=False)
 
 print("Employer dimension created:", len(dim_employer))
 print(dim_employer.head())
+
+
+# Skapa dimensionstabell för anställningsform
+dim_employment_type = df[["employment_type"]].drop_duplicates().copy()
+
+dim_employment_type = dim_employment_type.sort_values("employment_type")
+
+dim_employment_type["employment_type_id"] = range(
+    1, len(dim_employment_type) + 1)
+
+dim_employment_type = dim_employment_type[
+    ["employment_type_id", "employment_type"]]
+
+dim_employment_type.to_csv(
+    "data/gold/dim_employment_type.csv", index=False)
+
+print("Employment type dimension created:", len(dim_employment_type))
+print(dim_employment_type.head())
