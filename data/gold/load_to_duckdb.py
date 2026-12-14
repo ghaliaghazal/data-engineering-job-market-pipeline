@@ -1,7 +1,7 @@
 
 import duckdb
 
-# Skapa eller öppna databasen
+# öppna databasen
 con = duckdb.connect("data/job_market.duckdb")
 
 # Läs in Gold-tabellerna
@@ -26,5 +26,20 @@ con.execute("""
 """)
 
 print("Gold tables loaded into DuckDB!")
+
+# Visa antal rader i varje tabell
+tables = [
+    "dim_date",
+    "dim_employer",
+    "dim_employment_type",
+    "fact_job_ads"
+]
+
+for table in tables:
+    result = con.execute(
+        f"SELECT COUNT(*) FROM {table}"
+    ).fetchone()
+
+    print(f"{table}: {result[0]} rows")
 
 con.close()
