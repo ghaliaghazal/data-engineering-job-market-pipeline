@@ -23,4 +23,20 @@ result = con.execute("""
 
 print(result)
 
+
+# Visa arbetsgivare med flest jobbannonser
+result = con.execute("""
+    SELECT
+        dim_employer.employer,
+        COUNT(*) AS number_of_jobs
+    FROM fact_job_ads
+    JOIN dim_employer
+        ON fact_job_ads.employer_id = dim_employer.employer_id
+    GROUP BY dim_employer.employer
+    ORDER BY number_of_jobs DESC
+    LIMIT 10
+""").fetchdf()
+
+print(result)
+
 con.close()
