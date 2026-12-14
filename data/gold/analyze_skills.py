@@ -1,5 +1,6 @@
 import pandas as pd
 import ast
+from collections import Counter
 
 
 df = pd.read_csv("data/silver/clean_job_ads.csv")
@@ -14,3 +15,8 @@ for value in df["must_have"]:
         skills.append(skill["label"])
 
 print(skills[:20])
+
+# Räkna hur många gånger varje kompetens förekommer
+skill_counts = Counter(skills)
+
+print(skill_counts.most_common(10))
