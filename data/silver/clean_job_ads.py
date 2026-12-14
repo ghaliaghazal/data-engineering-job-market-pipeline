@@ -1,4 +1,31 @@
 import pandas as pd
+import ast
+
+# Förenkla kompetens och utbildningsinformation
+def simplify_requirements(value):
+    if isinstance(value, str):
+        data = ast.literal_eval(value)
+    else:
+        data = value
+
+    categories = [
+        "skills",
+        "languages",
+        "work_experiences",
+        "education",
+        "education_level"]
+
+    simplified = {}
+
+    for category in categories:
+        simplified[category] = [
+            {
+                "concept_id": item.get("concept_id"),
+                "label": item.get("label")
+            }
+            for item in data[category]]
+
+    return str(simplified)
 
 # Läs rådata från Bronze
 df = pd.read_json("data/bronze/raw_job_ads.json")
@@ -17,11 +44,16 @@ columns_to_keep = [
     "publication_date",
     "application_deadline",
     "employment_type",
-    "working_hours_type"
-]
+    "working_hours_type"]
 
 # Skapa en rensad DataFrame
 df_clean = df[columns_to_keep].copy()
+
+# Använd funktionen på Silver-data
+df_clean["must_have"] = df_clean["must_have"].apply(simplify_requirements)
+df_clean["nice_to_have"] = df_clean["nice_to_have"].apply(simplify_requirements)
+
+print(df_clean["must_have"].iloc[2])
 
 # Konvertera datumkolumner till datetime
 df_clean["publication_date"] = pd.to_datetime(df_clean["publication_date"])
@@ -41,8 +73,7 @@ print("Silver data saved successfully!")
 # Läs den sparade Silver-filen
 df_silver = pd.read_csv(
     "data/silver/clean_job_ads.csv",
-    parse_dates=["publication_date", "application_deadline"]
-)
+    parse_dates=["publication_date", "application_deadline"])
 
 # Kontrollera saknade värden
 print(df_silver.isnull().sum().sort_values(ascending=False))
