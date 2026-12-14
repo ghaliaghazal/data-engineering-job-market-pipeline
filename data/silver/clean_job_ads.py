@@ -27,6 +27,18 @@ def simplify_requirements(value):
 
     return str(simplified)
 
+# Förenkla information om anställningsform
+def simplify_employment_type(value):
+    if isinstance(value, str):
+        data = ast.literal_eval(value)
+    else:
+        data = value
+
+    return str({
+        "concept_id": data.get("concept_id"),
+        "label": data.get("label")})
+
+
 # Läs rådata från Bronze
 df = pd.read_json("data/bronze/raw_job_ads.json")
 
@@ -49,11 +61,10 @@ columns_to_keep = [
 # Skapa en rensad DataFrame
 df_clean = df[columns_to_keep].copy()
 
-# Använd funktionen på Silver-data
+# Förenkla informationen
 df_clean["must_have"] = df_clean["must_have"].apply(simplify_requirements)
 df_clean["nice_to_have"] = df_clean["nice_to_have"].apply(simplify_requirements)
-
-print(df_clean["must_have"].iloc[2])
+df_clean["employment_type"] = df_clean["employment_type"].apply(simplify_employment_type)
 
 # Konvertera datumkolumner till datetime
 df_clean["publication_date"] = pd.to_datetime(df_clean["publication_date"])
@@ -87,5 +98,8 @@ print(df_silver.dtypes)
 # Undersök efterfrågade kompetenser
 print(df_silver["must_have"].head(5))
 print(df_silver["nice_to_have"].head(5))
+print(df_silver["employment_type"].head(5))
 
 print(df_silver["must_have"].iloc[2])
+
+
