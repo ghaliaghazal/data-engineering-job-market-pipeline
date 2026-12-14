@@ -219,3 +219,4 @@ __marimo__/
 
 # DuckDB database
 data/job_market.duckdb
+data/job_market.duckdb.wal
