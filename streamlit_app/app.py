@@ -12,7 +12,11 @@ image_path = Path(__file__).parent / "static" / "Data Engineering Job Market in 
 st.image(str(image_path), use_container_width=True)
 
 st.title("Swedish Data Engineer Job Market")
-st.write("Analysis of Swedish Data Engineer job advertisements.")
+st.markdown(
+    """
+    Explore the Swedish Data Engineer job market through
+    job advertisements, employer trends and demanded skills.
+    """)
 
 # Anslut till DuckDB
 con = duckdb.connect("data/job_market.duckdb", read_only=True)
