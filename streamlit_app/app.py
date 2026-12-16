@@ -26,7 +26,22 @@ total_jobs = con.execute(
     "SELECT COUNT(*) FROM fact_job_ads"
 ).fetchone()[0]
 
-st.metric("Total Job Ads", total_jobs)
+# Visa nyckelstatistik
+col1, col2, col3 = st.columns(3)
+
+col1.metric("Total Job Advertisements", total_jobs)
+
+total_employers = con.execute(
+    "SELECT COUNT(*) FROM dim_employer"
+).fetchone()[0]
+
+col2.metric("Total Employers", total_employers)
+
+total_employment_types = con.execute(
+    "SELECT COUNT(*) FROM dim_employment_type"
+).fetchone()[0]
+
+col3.metric("Employment Types", total_employment_types)
 
 # Visa antal jobbannonser per år
 jobs_by_year = con.execute("""
