@@ -7,7 +7,8 @@ st.set_page_config(
 
 pages = [
     st.Page("home.py", title="Home", default=True),
-    st.Page("pages/1_Job_Market_Analysis.py", title="Job Market Analysis"),]
+    st.Page("pages/1_Job_Market_Analysis.py", title="Job Market Analysis"),
+    st.Page("pages/2_Skills_Analysis.py", title="Skills Analysis"),]
 
 navigation = st.navigation(pages)
 navigation.run()
