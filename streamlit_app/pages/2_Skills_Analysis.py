@@ -37,7 +37,7 @@ fig.update_layout(
 
 st.plotly_chart(fig, use_container_width=True)
 
-# Hämta alla kompetenser
+# Visa alla kompetenser i en tabell
 all_skills = con.execute("""
     SELECT
         skill,
@@ -46,12 +46,14 @@ all_skills = con.execute("""
     ORDER BY number_of_jobs DESC
 """).df()
 
-st.subheader("Skills Distribution")
+st.subheader("All Required Skills")
 
-fig = px.treemap(
+st.dataframe(
     all_skills,
-    path=["skill"],
-    values="number_of_jobs"
+    use_container_width=True,
+    hide_index=True,
+    column_config={
+        "skill": "Skill",
+        "number_of_jobs": "Number of Jobs"
+    }
 )
-
-st.plotly_chart(fig, use_container_width=True)
