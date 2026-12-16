@@ -1,8 +1,11 @@
 import streamlit as st
 import duckdb
 from pathlib import Path
+from styles import apply_styles
 
 st.set_page_config(page_title="Data Engineer Job Market", layout="wide")
+
+apply_styles()
 
 # Visa bild för Data Engineer-arbetsmarknaden i Sverige
 image_path = Path(__file__).parent / "static" / "Data Engineering Job Market in Sweden.png"
