@@ -40,6 +40,19 @@ total_employment_types = con.execute(
 
 col3.metric("Employment Types", total_employment_types)
 
+# Visa datumintervallet
+date_range = con.execute("""
+    SELECT
+        MIN(publication_date) AS first_date,
+        MAX(publication_date) AS last_date
+    FROM fact_job_ads
+""").fetchone()
+
+st.write(
+    f"Data period: {date_range[0].strftime('%Y-%m-%d')} to "
+    f"{date_range[1].strftime('%Y-%m-%d')}"
+)
+
 # Visa antal jobbannonser per år
 jobs_by_year = con.execute("""
     SELECT
