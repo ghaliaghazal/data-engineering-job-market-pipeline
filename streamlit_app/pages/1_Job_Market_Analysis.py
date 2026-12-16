@@ -32,3 +32,22 @@ st.bar_chart(
     x="employer",
     y="number_of_jobs"
 )
+
+# Hämta antalet jobbannonser per anställningsform
+employment_types = con.execute("""
+    SELECT
+        t.employment_type,
+        COUNT(*) AS number_of_jobs
+    FROM fact_job_ads f
+    JOIN dim_employment_type t
+        ON f.employment_type_id = t.employment_type_id
+    GROUP BY t.employment_type
+    ORDER BY number_of_jobs DESC
+""").df()
+
+st.subheader("Employment Types")
+st.bar_chart(
+    employment_types,
+    x="employment_type",
+    y="number_of_jobs"
+)
