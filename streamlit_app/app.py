@@ -23,8 +23,7 @@ con = duckdb.connect("data/job_market.duckdb", read_only=True)
 
 # Visa totalt antal jobbannonser
 total_jobs = con.execute(
-    "SELECT COUNT(*) FROM fact_job_ads"
-).fetchone()[0]
+    "SELECT COUNT(*) FROM fact_job_ads").fetchone()[0]
 
 # Visa nyckelstatistik
 col1, col2, col3 = st.columns(3)
@@ -32,14 +31,12 @@ col1, col2, col3 = st.columns(3)
 col1.metric("Total Job Advertisements", total_jobs)
 
 total_employers = con.execute(
-    "SELECT COUNT(*) FROM dim_employer"
-).fetchone()[0]
+    "SELECT COUNT(*) FROM dim_employer").fetchone()[0]
 
 col2.metric("Total Employers", total_employers)
 
 total_employment_types = con.execute(
-    "SELECT COUNT(*) FROM dim_employment_type"
-).fetchone()[0]
+    "SELECT COUNT(*) FROM dim_employment_type").fetchone()[0]
 
 col3.metric("Employment Types", total_employment_types)
 
@@ -53,7 +50,29 @@ jobs_by_year = con.execute("""
         ON f.date_id = d.date_id
     GROUP BY d.year
     ORDER BY d.year
+    """).df()
+
+st.subheader("Job Advertisements by Year")
+st.bar_chart(jobs_by_year, x="year", y="number_of_jobs")
+
+#Visa antal jobbannonser per månad
+jobs_by_month = con.execute("""
+    SELECT
+        d.year,
+        d.month,
+        COUNT(*) AS number_of_jobs
+    FROM fact_job_ads f
+    JOIN dim_date d
+        ON f.date_id = d.date_id
+    GROUP BY d.year, d.month
+    ORDER BY d.year, d.month
 """).df()
 
-st.subheader("Job Ads by Year")
-st.bar_chart(jobs_by_year, x="year", y="number_of_jobs")
+jobs_by_month["year"] = jobs_by_month["year"].astype(str)
+
+st.subheader("Job Advertisements by Month")
+st.line_chart(
+    jobs_by_month,
+    x="month",
+    y="number_of_jobs",
+    color="year")
