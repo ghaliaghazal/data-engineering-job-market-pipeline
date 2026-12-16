@@ -12,6 +12,31 @@ st.write(
 # Anslut till DuckDB
 con = duckdb.connect("data/job_market.duckdb", read_only=True)
 
+# Hämta statistik om kompetenser
+total_skill_mentions = con.execute("""
+    SELECT SUM(number_of_jobs)
+    FROM skill_counts
+""").fetchone()[0]
+
+ads_with_skills = con.execute("""
+    SELECT COUNT(*)
+    FROM fact_job_ads
+    WHERE must_have NOT LIKE '%''skills'': []%'
+""").fetchone()[0]
+
+different_skills = con.execute("""
+    SELECT COUNT(*)
+    FROM skill_counts
+""").fetchone()[0]
+
+st.subheader("Skills Overview")
+
+col1, col2, col3 = st.columns(3)
+
+col1.metric("Total Skill Mentions", total_skill_mentions)
+col2.metric("Job Advertisements with Skills", ads_with_skills)
+col3.metric("Unique Skills", different_skills)
+
 # Hämta de mest efterfrågade kompetenserna
 skills = con.execute("""
     SELECT
