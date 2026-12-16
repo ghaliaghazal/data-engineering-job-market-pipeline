@@ -3,7 +3,7 @@ import duckdb
 from pathlib import Path
 from styles import apply_styles
 
-st.set_page_config(page_title="Data Engineer Job Market", layout="wide")
+st.set_page_config(page_title="Data Engineer Job Market",page_icon="📊", layout="wide")
 
 apply_styles()
 
