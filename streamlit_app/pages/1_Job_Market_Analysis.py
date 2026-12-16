@@ -1,5 +1,6 @@
 import streamlit as st
 import duckdb
+import plotly.express as px
 
 st.set_page_config(
     page_title="Job Market Analysis",
@@ -12,6 +13,25 @@ st.write(
 
 
 con = duckdb.connect("data/job_market.duckdb", read_only=True)
+
+# Visa statistik över arbetsgivare
+total_employers = con.execute(
+    "SELECT COUNT(*) FROM dim_employer"
+).fetchone()[0]
+
+average_jobs = con.execute("""
+    SELECT AVG(number_of_jobs)
+    FROM (
+        SELECT COUNT(*) AS number_of_jobs
+        FROM fact_job_ads
+        GROUP BY employer_id
+    )
+""").fetchone()[0]
+
+col1, col2 = st.columns(2)
+
+col1.metric("Total Employers", total_employers)
+col2.metric("Average Job Advertisement per Employer", round(average_jobs, 1))
 
 # Hämta de 10 främsta arbetsgivarna
 top_employers = con.execute("""
@@ -46,8 +66,18 @@ employment_types = con.execute("""
 """).df()
 
 st.subheader("Employment Types")
-st.bar_chart(
+
+fig = px.pie(
     employment_types,
-    x="employment_type",
-    y="number_of_jobs"
+    names="employment_type",
+    values="number_of_jobs",
+    hole=0.5
 )
+
+fig.update_traces(
+    textinfo="percent",
+    textposition="inside"
+)
+
+st.plotly_chart(fig, use_container_width=True)
+
