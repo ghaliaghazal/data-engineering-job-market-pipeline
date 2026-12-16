@@ -48,11 +48,11 @@ date_range = con.execute("""
     FROM fact_job_ads
 """).fetchone()
 
-st.write(
-    f"Data period: {date_range[0].strftime('%Y-%m-%d')} to "
-    f"{date_range[1].strftime('%Y-%m-%d')}"
-)
-
+st.caption(
+    f"Data period: {date_range[0].strftime('%Y-%m-%d')} "
+    f"to {date_range[1].strftime('%Y-%m-%d')} "
+    "| December 2026 contains incomplete data.")
+    
 # Visa antal jobbannonser per år
 jobs_by_year = con.execute("""
     SELECT
