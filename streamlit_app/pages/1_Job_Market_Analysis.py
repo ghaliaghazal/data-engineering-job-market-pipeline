@@ -49,11 +49,23 @@ top_employers = con.execute("""
 """).df()
 
 st.subheader("Top 10 Employers")
-st.bar_chart(
+
+fig = px.bar(
     top_employers,
-    x="employer",
-    y="number_of_jobs"
+    x="number_of_jobs",
+    y="employer",
+    orientation="h",
+    labels={
+        "number_of_jobs": "Number of Jobs",
+        "employer": ""
+    }
 )
+
+fig.update_layout(
+    yaxis={"categoryorder": "total ascending"}
+)
+
+st.plotly_chart(fig, use_container_width=True)
 
 # Hämta antalet jobbannonser per anställningsform
 employment_types = con.execute("""

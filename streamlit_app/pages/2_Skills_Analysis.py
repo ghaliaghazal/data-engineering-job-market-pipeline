@@ -53,7 +53,11 @@ fig = px.bar(
     skills,
     x="number_of_jobs",
     y="skill",
-    orientation="h"
+    orientation="h",
+    labels={
+        "number_of_jobs": "Number of Jobs",
+        "skill": ""
+    }
 )
 
 fig.update_layout(

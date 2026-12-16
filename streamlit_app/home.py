@@ -66,7 +66,7 @@ jobs_by_year = con.execute("""
     """).df()
 
 st.subheader("Job Advertisements by Year")
-st.bar_chart(jobs_by_year, x="year", y="number_of_jobs")
+st.bar_chart(jobs_by_year, x="year", y="number_of_jobs", y_label="Number of Jobs")
 
 #Visa antal jobbannonser per månad
 jobs_by_month = con.execute("""
@@ -88,4 +88,5 @@ st.line_chart(
     jobs_by_month,
     x="month",
     y="number_of_jobs",
+    y_label="Number of Jobs",
     color="year")
