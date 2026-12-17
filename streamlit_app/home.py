@@ -1,9 +1,9 @@
 import streamlit as st
 import duckdb
+import plotly.express as px
 from pathlib import Path
-from styles import apply_styles
+from styles import apply_styles, style_chart
 
-st.set_page_config(page_title="Data Engineer Job Market",page_icon="📊", layout="wide")
 
 apply_styles()
 
@@ -12,8 +12,8 @@ image_path = Path(__file__).parent / "static" / "Data Engineering Job Market in 
 st.image(str(image_path), use_container_width=True)
 
 st.title("Swedish Data Engineer Job Market")
-st.markdown(
-    """
+
+st.markdown("""
     Explore the Swedish Data Engineer job market through
     job advertisements, employer trends and demanded skills.
     """)
@@ -66,7 +66,32 @@ jobs_by_year = con.execute("""
     """).df()
 
 st.subheader("Job Advertisements by Year")
-st.bar_chart(jobs_by_year, x="year", y="number_of_jobs", y_label="Number of Jobs")
+###
+fig = px.bar(
+    jobs_by_year,
+    x="year",
+    y="number_of_jobs",
+    labels={
+        "year": "Year",
+        "number_of_jobs": "Number of Jobs"
+    }
+)
+
+fig.update_layout(
+    xaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    },
+    yaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    }
+)
+
+fig = style_chart(fig)
+
+st.plotly_chart(fig, use_container_width=True)
+
 
 #Visa antal jobbannonser per månad
 jobs_by_month = con.execute("""
@@ -84,9 +109,33 @@ jobs_by_month = con.execute("""
 jobs_by_month["year"] = jobs_by_month["year"].astype(str)
 
 st.subheader("Job Advertisements by Month")
-st.line_chart(
+fig = px.line(
     jobs_by_month,
     x="month",
     y="number_of_jobs",
-    y_label="Number of Jobs",
-    color="year")
+    color="year",
+    markers=True,
+    labels={
+        "month": "Month",
+        "number_of_jobs": "Number of Jobs",
+        "year": "Year"
+    }
+)
+
+fig.update_layout(
+    xaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    },
+    yaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    },
+    legend={
+        "font": {"color": "#ffffff"}
+    }
+)
+
+fig = style_chart(fig)
+
+st.plotly_chart(fig, use_container_width=True)

@@ -1,6 +1,9 @@
 import streamlit as st
 import duckdb
 import plotly.express as px
+from styles import apply_styles, style_chart
+
+apply_styles()
 
 st.set_page_config(
     page_title="Job Market Analysis",
@@ -62,8 +65,17 @@ fig = px.bar(
 )
 
 fig.update_layout(
-    yaxis={"categoryorder": "total ascending"}
+    yaxis={
+        "categoryorder": "total ascending",
+        "tickfont": {"color": "#ffffff"}
+    },
+    xaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    }
 )
+
+fig = style_chart(fig)
 
 st.plotly_chart(fig, use_container_width=True)
 

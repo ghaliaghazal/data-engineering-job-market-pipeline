@@ -2,6 +2,10 @@
 import streamlit as st
 import duckdb
 import plotly.express as px
+import plotly.graph_objects as go
+from styles import apply_styles, style_chart, show_table
+
+apply_styles()
 
 st.title("Skills Analysis")
 
@@ -61,8 +65,16 @@ fig = px.bar(
 )
 
 fig.update_layout(
-    yaxis={"categoryorder": "total ascending"}
+    yaxis={
+        "categoryorder": "total ascending",
+        "tickfont": {"color": "#ffffff"}
+    },
+    xaxis={
+        "tickfont": {"color": "#ffffff"},
+        "title_font": {"color": "#ffffff"}
+    }
 )
+fig = style_chart(fig)
 
 st.plotly_chart(fig, use_container_width=True)
 
@@ -77,12 +89,30 @@ all_skills = con.execute("""
 
 st.subheader("All Required Skills")
 
-st.dataframe(
-    all_skills,
-    use_container_width=True,
-    hide_index=True,
-    column_config={
-        "skill": "Skill",
-        "number_of_jobs": "Number of Jobs"
-    }
+fig = go.Figure(data=[
+    go.Table(
+        header=dict(
+            values=["Skill", "Number of Jobs"],
+            fill_color="#473345",
+            font=dict(color="#ffffff", size=14),
+            align="left"
+        ),
+        cells=dict(
+            values=[
+                all_skills["skill"],
+                all_skills["number_of_jobs"]
+            ],
+            fill_color="#3C405B",
+            font=dict(color="#ffffff", size=13),
+            align="left",
+            height=30
+        )
+    )
+])
+
+fig.update_layout(
+    paper_bgcolor="rgba(0,0,0,0)",
+    margin=dict(l=0, r=0, t=10, b=10)
 )
+
+st.plotly_chart(fig, use_container_width=True)
