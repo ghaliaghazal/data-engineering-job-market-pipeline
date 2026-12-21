@@ -1,10 +1,21 @@
 import streamlit as st
 
 from chatbot import agent
+from pathlib import Path
+
 
 st.title("AI Chatbot")
 
 st.write("Ask questions about Data Engineering and the Swedish job market.")
+
+image_path = (
+    Path(__file__).parent
+    / "static"
+    / "AI Chatbot Robot.png"
+)
+
+st.image(str(image_path), width=600)
+
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
