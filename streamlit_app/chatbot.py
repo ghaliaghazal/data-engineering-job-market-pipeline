@@ -31,29 +31,39 @@ agent = Agent(
     model,
     output_type=ChatbotResponse,
     instructions=(
+        "You are a helpful Data Engineering assistant. "
         "Answer general questions using your own knowledge. "
-        "Use the get_job_ads_count tool when the user asks about "
-        "the number of job ads in the project database."
+        "For questions about the project database, use the "
+        "query_job_market_database tool. "
+        "The database contains these tables: "
+        "dim_date, dim_employer, dim_employment_type and fact_job_ads. "
+        "Use SQL to retrieve the information needed. "
+        "You can inspect table columns through information_schema. "
+        "Never invent project data. "
+        "If the question is unrelated to the project, answer using "
+        "your general knowledge."
     ),
 )
 
 
 @agent.tool_plain
-def get_job_ads_count(use_database: str = "") -> int:
-    """Get the total number of job advertisements in the project database."""
+def query_job_market_database(sql_query: str) -> str:
+    """Query the project database using SQL SELECT statements."""
+
+    if not sql_query.strip().lower().startswith(("select", "with")):
+        return "Only SELECT queries are allowed."
 
     con = duckdb.connect(str(DB_PATH), read_only=True)
 
     try:
-        result = con.execute(
-            "SELECT COUNT(*) FROM fact_job_ads"
-        ).fetchone()
-        return result[0]
+        result = con.execute(sql_query)
+        rows = result.fetchmany(50)
+        columns = [column[0] for column in result.description]
+
+        return str([dict(zip(columns, row)) for row in rows])
+
+    except Exception as error:
+        return f"Database query error: {error}"
+
     finally:
         con.close()
-
-
-result = agent.run_sync("How many job advertisements are in my project database?")
-
-print("Ämne:", result.output.topic)
-print("Svar:", result.output.answer)
