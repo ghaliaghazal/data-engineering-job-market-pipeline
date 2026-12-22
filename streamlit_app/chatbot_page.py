@@ -20,6 +20,9 @@ st.image(str(image_path), width=600)
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
+if "message_history" not in st.session_state:
+    st.session_state.message_history = []
+
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
@@ -34,7 +37,11 @@ if prompt := st.chat_input("Ask me anything..."):
 
     with st.chat_message("assistant"):
         with st.spinner("Thinking..."):
-            result = agent.run_sync(prompt)
+            result = agent.run_sync(
+                prompt, 
+                message_history=st.session_state.message_history,)
+            st.session_state.message_history = result.all_messages()
+
             answer = result.output.answer
             st.markdown(answer)
 
